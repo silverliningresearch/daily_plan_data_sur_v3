@@ -5,7 +5,7 @@ let interview_statistics = `[
         "AirlineCode": "D8",
         "Q1": 2,
         "completed_interviews": 1,
-        "download_time": "28-11-2026 18:14:45"
+        "download_time": "28-11-2026 19:20:08"
     },
     {
         "Interview_Date": "2026-07-02",
