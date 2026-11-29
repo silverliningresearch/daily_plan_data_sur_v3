@@ -3,7 +3,7 @@ let interview_statistics  = `[
         "InterviewDate": "2026-10-24",
         "quota_id": "7-Eleven (T4)\u2666TERMINAL 4\u2666Airside\u2666#02-240\u2666CS",
         "Number of interviews": 1,
-        "download_time": "29-11-2026 17:52:39"
+        "download_time": "29-11-2026 18:56:57"
     },
     {
         "InterviewDate": "2026-10-24",
@@ -3922,6 +3922,11 @@ let interview_statistics  = `[
     },
     {
         "InterviewDate": "2026-11-29",
+        "quota_id": "Chow Tai Fook\u2666TERMINAL 1\u2666Airside\u2666#02-29\u2666JW",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-11-29",
         "quota_id": "Crystal Jade La Mian Xiao Long Bao\u2666TERMINAL 1\u2666Airside\u2666#03-54\u2666FBA",
         "Number of interviews": 1
     },
@@ -4022,6 +4027,11 @@ let interview_statistics  = `[
     },
     {
         "InterviewDate": "2026-11-29",
+        "quota_id": "Perfumes & Cosmetics (T1 DTC)\u2666TERMINAL 1\u2666Airside\u2666#02-37/38\u2666PC",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-11-29",
         "quota_id": "Perfumes & Cosmetics (T1 DTE)\u2666TERMINAL 1\u2666Airside\u2666#02-64\u2666PC",
         "Number of interviews": 1
     },
@@ -4032,7 +4042,17 @@ let interview_statistics  = `[
     },
     {
         "InterviewDate": "2026-11-29",
+        "quota_id": "Plaza Premium Lounge\u2666TERMINAL 1\u2666Airside\u2666#03-03\u2666HL",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-11-29",
         "quota_id": "Qeelin\u2666TERMINAL 1\u2666Airside\u2666#02-78\u2666LX",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-11-29",
+        "quota_id": "SG Hawker\u2666TERMINAL 1\u2666Airside\u2666#03-47/48\u2666FBA",
         "Number of interviews": 1
     },
     {
