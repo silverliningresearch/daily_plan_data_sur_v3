@@ -5,7 +5,7 @@ let location_percent = `[
         "Location": "T1-A/E04",
         "Exit_belt": "Baggage belts",
         "Percentage": 78,
-        "download_time": "29-11-2026 17:35:10"
+        "download_time": "29-11-2026 18:39:50"
     },
     {
         "Year": "2026",
@@ -207,14 +207,14 @@ let location_percent = `[
         "Year": "2026",
         "Month": "03",
         "Location": "T1-E",
-        "Exit_belt": "Landside",
+        "Exit_belt": "Baggage belts",
         "Percentage": 34
     },
     {
         "Year": "2026",
         "Month": "03",
         "Location": "T1-E",
-        "Exit_belt": "Baggage belts",
+        "Exit_belt": "Landside",
         "Percentage": 34
     },
     {
@@ -1152,22 +1152,22 @@ let location_percent = `[
         "Year": "2026",
         "Month": "11",
         "Location": "T1-C",
-        "Exit_belt": "Landside",
-        "Percentage": 33
+        "Exit_belt": "Baggage belts",
+        "Percentage": 43
     },
     {
         "Year": "2026",
         "Month": "11",
         "Location": "T1-C",
         "Exit_belt": "Exit",
-        "Percentage": 33
+        "Percentage": 29
     },
     {
         "Year": "2026",
         "Month": "11",
         "Location": "T1-C",
-        "Exit_belt": "Baggage belts",
-        "Percentage": 33
+        "Exit_belt": "Landside",
+        "Percentage": 29
     },
     {
         "Year": "2026",
@@ -1447,7 +1447,7 @@ let location_percent = `[
         "Month": "11",
         "Location": "Total",
         "Exit_belt": "Landside",
-        "Percentage": 26
+        "Percentage": 25
     },
     {
         "Year": "2026",
