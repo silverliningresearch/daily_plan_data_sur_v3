@@ -3,7 +3,7 @@ let interview_statistics  = `[
         "InterviewDate": "2026-10-24",
         "quota_id": "7-Eleven (T4)\u2666TERMINAL 4\u2666Airside\u2666#02-240\u2666CS",
         "Number of interviews": 1,
-        "download_time": "29-11-2026 15:35:00"
+        "download_time": "29-11-2026 16:48:22"
     },
     {
         "InterviewDate": "2026-10-24",
@@ -3907,6 +3907,11 @@ let interview_statistics  = `[
     },
     {
         "InterviewDate": "2026-11-29",
+        "quota_id": "BEE CHENG HIANG\u2666TERMINAL 1\u2666Airside\u2666#02-K24\u2666CCD",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-11-29",
         "quota_id": "Changi Transit Hotel\u2666TERMINAL 1\u2666Airside\u2666#03-139/140\u2666HL",
         "Number of interviews": 1
     },
@@ -3922,6 +3927,11 @@ let interview_statistics  = `[
     },
     {
         "InterviewDate": "2026-11-29",
+        "quota_id": "Hugo Boss\u2666TERMINAL 1\u2666Airside\u2666#02-76\u2666LX",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-11-29",
         "quota_id": "LT T1 Arrival East\u2666TERMINAL 1\u2666Airside\u2666#01-10F\u2666LT",
         "Number of interviews": 1
     },
@@ -3932,7 +3942,32 @@ let interview_statistics  = `[
     },
     {
         "InterviewDate": "2026-11-29",
+        "quota_id": "LT T1 DT East\u2666TERMINAL 1\u2666Airside\u2666#02-68\u2666LT",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-11-29",
+        "quota_id": "Lindt\u2666TERMINAL 1\u2666Airside\u2666#02-K23\u2666CCD",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-11-29",
+        "quota_id": "Longchamp\u2666TERMINAL 1\u2666Airside\u2666#02-77\u2666MP",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-11-29",
+        "quota_id": "Maison Marou\u2666TERMINAL 1\u2666Airside\u2666#02-K26\u2666CCD",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-11-29",
         "quota_id": "ORCHID CAFETERIA\u2666TERMINAL 1\u2666Landside\u2666#B1-12A\u2666FBL",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-11-29",
+        "quota_id": "Oakley\u2666TERMINAL 1\u2666Airside\u2666#02-73\u2666MP",
         "Number of interviews": 1
     },
     {
@@ -3943,6 +3978,21 @@ let interview_statistics  = `[
     {
         "InterviewDate": "2026-11-29",
         "quota_id": "Perfumes & Cosmetics (T1 ABW)\u2666TERMINAL 1\u2666Airside\u2666#01-22F\u2666PC",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-11-29",
+        "quota_id": "Qeelin\u2666TERMINAL 1\u2666Airside\u2666#02-78\u2666LX",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-11-29",
+        "quota_id": "World of Tiger Bar\u2666TERMINAL 1\u2666Airside\u2666#03-52\u2666FBA",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-11-29",
+        "quota_id": "Wu Fang Zhai\u2666TERMINAL 1\u2666Airside\u2666#03-K05\u2666FBA",
         "Number of interviews": 1
     }
 ]    
