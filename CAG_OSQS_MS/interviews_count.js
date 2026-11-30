@@ -3,7 +3,7 @@ let interview_statistics  = `[
         "InterviewDate": "2026-10-24",
         "quota_id": "7-Eleven (T4)\u2666TERMINAL 4\u2666Airside\u2666#02-240\u2666CS",
         "Number of interviews": 1,
-        "download_time": "30-11-2026 19:25:48"
+        "download_time": "30-11-2026 20:29:44"
     },
     {
         "InterviewDate": "2026-10-24",
@@ -4122,7 +4122,17 @@ let interview_statistics  = `[
     },
     {
         "InterviewDate": "2026-11-30",
+        "quota_id": "Ambassador Transit Lounge\u2666TERMINAL 3\u2666Airside\u2666#03-14\u2666HL",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-11-30",
         "quota_id": "Bacha Coffee (T3 DTN)\u2666TERMINAL 3\u2666Airside\u2666#02-52\u2666CCD",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-11-30",
+        "quota_id": "Beyond The Vines\u2666TERMINAL 3\u2666Airside\u2666#02-50\u2666MP",
         "Number of interviews": 1
     },
     {
@@ -4133,6 +4143,11 @@ let interview_statistics  = `[
     {
         "InterviewDate": "2026-11-30",
         "quota_id": "Burger King\u2666TERMINAL 3\u2666Airside\u2666#03-13\u2666FBA",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-11-30",
+        "quota_id": "Changi Transit Hotel\u2666TERMINAL 3\u2666Airside\u2666#03-15\u2666HL",
         "Number of interviews": 1
     },
     {
@@ -4153,6 +4168,16 @@ let interview_statistics  = `[
     {
         "InterviewDate": "2026-11-30",
         "quota_id": "Ferragamo\u2666TERMINAL 2\u2666Airside\u2666#02-222 (#026-078E)\u2666LX",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-11-30",
+        "quota_id": "Fragrance Bak Kwa\u2666TERMINAL 3\u2666Airside\u2666#02-64\u2666CCD",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-11-30",
+        "quota_id": "GHN4\u2666TERMINAL 3\u2666Airside\u2666GHN4 (B1-4)\u2666FBA",
         "Number of interviews": 1
     },
     {
@@ -4273,6 +4298,11 @@ let interview_statistics  = `[
     {
         "InterviewDate": "2026-11-30",
         "quota_id": "iStudio\u2666TERMINAL 3\u2666Airside\u2666#02-54\u2666EL",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-11-30",
+        "quota_id": "lululemon\u2666TERMINAL 3\u2666Airside\u2666#02-49\u2666MP",
         "Number of interviews": 1
     }
 ]    
