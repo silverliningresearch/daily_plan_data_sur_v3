@@ -5,7 +5,7 @@ let interview_statistics = `[
         "Survey": 1,
         "Location": 8888888,
         "Number of interviews": 3,
-        "download_time": "01-12-2026 01:17:38"
+        "download_time": "01-12-2026 02:24:30"
     },
     {
         "InterviewDate": "2024-04-13",
