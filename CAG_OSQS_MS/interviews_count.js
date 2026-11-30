@@ -3,7 +3,7 @@ let interview_statistics  = `[
         "InterviewDate": "2026-10-24",
         "quota_id": "7-Eleven (T4)\u2666TERMINAL 4\u2666Airside\u2666#02-240\u2666CS",
         "Number of interviews": 1,
-        "download_time": "30-11-2026 20:29:44"
+        "download_time": "30-11-2026 21:34:05"
     },
     {
         "InterviewDate": "2026-10-24",
@@ -4222,6 +4222,11 @@ let interview_statistics  = `[
     },
     {
         "InterviewDate": "2026-11-30",
+        "quota_id": "LT T3 Duplex\u2666TERMINAL 3\u2666Airside\u2666#02-37/39E & #03-07/08\u2666LT",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-11-30",
         "quota_id": "Lacoste\u2666TERMINAL 2\u2666Airside\u2666#02-227\u2666MP",
         "Number of interviews": 1
     },
@@ -4252,6 +4257,16 @@ let interview_statistics  = `[
     },
     {
         "InterviewDate": "2026-11-30",
+        "quota_id": "Perfumes & Cosmetics (T3 DTC)\u2666TERMINAL 3\u2666Airside\u2666#02-35E & 03-06B (Central)\u2666PC",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-11-30",
+        "quota_id": "Perfumes & Cosmetics (T3 DTS)\u2666TERMINAL 3\u2666Airside\u2666#02-03\u2666PC",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-11-30",
         "quota_id": "Polo Ralph Lauren\u2666TERMINAL 2\u2666Airside\u2666#02-225-04\u2666LX",
         "Number of interviews": 1
     },
@@ -4268,6 +4283,11 @@ let interview_statistics  = `[
     {
         "InterviewDate": "2026-11-30",
         "quota_id": "Singapore Food Street\u2666TERMINAL 3\u2666Airside\u2666#03-011\u2666FBA",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-11-30",
+        "quota_id": "Sprint-Cass (T3 DTS)\u2666TERMINAL 3\u2666Airside\u2666#02-30\u2666EL",
         "Number of interviews": 1
     },
     {
