@@ -3,7 +3,7 @@ let interview_statistics = `[
         "InterviewDate": "2023-04-01",
         "quota_id": "HU492-PEK",
         "Number of interviews": 7,
-        "download_time": "30-11-2026 10:12:54"
+        "download_time": "30-11-2026 11:20:18"
     },
     {
         "InterviewDate": "2023-04-01",
@@ -207937,6 +207937,16 @@ let interview_statistics = `[
     },
     {
         "InterviewDate": "2026-11-30",
+        "quota_id": "BA389-LHR",
+        "Number of interviews": 3
+    },
+    {
+        "InterviewDate": "2026-11-30",
+        "quota_id": "CX294-HKG",
+        "Number of interviews": 6
+    },
+    {
+        "InterviewDate": "2026-11-30",
         "quota_id": "EJU2986-FCO",
         "Number of interviews": 3
     },
@@ -207952,8 +207962,23 @@ let interview_statistics = `[
     },
     {
         "InterviewDate": "2026-11-30",
+        "quota_id": "KL1704-AMS",
+        "Number of interviews": 7
+    },
+    {
+        "InterviewDate": "2026-11-30",
         "quota_id": "LX787-ZRH",
         "Number of interviews": 2
+    },
+    {
+        "InterviewDate": "2026-11-30",
+        "quota_id": "SK4744-OSL",
+        "Number of interviews": 11
+    },
+    {
+        "InterviewDate": "2026-11-30",
+        "quota_id": "SK590-ARN",
+        "Number of interviews": 4
     },
     {
         "InterviewDate": "2026-11-30",
@@ -207993,11 +208018,16 @@ let interview_statistics = `[
     {
         "InterviewDate": "2026-11-30",
         "quota_id": "SN3815-LIS",
-        "Number of interviews": 3
+        "Number of interviews": 10
     },
     {
         "InterviewDate": "2026-11-30",
         "quota_id": "SN501-JFK",
+        "Number of interviews": 6
+    },
+    {
+        "InterviewDate": "2026-11-30",
+        "quota_id": "TK1938-IST",
         "Number of interviews": 6
     },
     {
@@ -208008,7 +208038,7 @@ let interview_statistics = `[
     {
         "InterviewDate": "2026-11-30",
         "quota_id": "UX1172-MAD",
-        "Number of interviews": 6
+        "Number of interviews": 8
     },
     {
         "InterviewDate": "2026-11-30",

@@ -3,7 +3,7 @@ let destAirlines_statistics  = `[
         "InterviewDate": "2023-04-01",
         "quota_id": "EWR-UA",
         "Number of interviews": 2,
-        "download_time": "30-11-2026 10:12:55"
+        "download_time": "30-11-2026 11:20:18"
     },
     {
         "InterviewDate": "2023-04-01",
@@ -189457,6 +189457,16 @@ let destAirlines_statistics  = `[
     },
     {
         "InterviewDate": "2026-11-30",
+        "quota_id": "AMS-KL",
+        "Number of interviews": 7
+    },
+    {
+        "InterviewDate": "2026-11-30",
+        "quota_id": "ARN-SK",
+        "Number of interviews": 4
+    },
+    {
+        "InterviewDate": "2026-11-30",
         "quota_id": "BCN-VY",
         "Number of interviews": 7
     },
@@ -189477,8 +189487,23 @@ let destAirlines_statistics  = `[
     },
     {
         "InterviewDate": "2026-11-30",
+        "quota_id": "HKG-CX",
+        "Number of interviews": 6
+    },
+    {
+        "InterviewDate": "2026-11-30",
+        "quota_id": "IST-TK",
+        "Number of interviews": 6
+    },
+    {
+        "InterviewDate": "2026-11-30",
         "quota_id": "JFK-SN",
         "Number of interviews": 6
+    },
+    {
+        "InterviewDate": "2026-11-30",
+        "quota_id": "LHR-BA",
+        "Number of interviews": 3
     },
     {
         "InterviewDate": "2026-11-30",
@@ -189493,7 +189518,7 @@ let destAirlines_statistics  = `[
     {
         "InterviewDate": "2026-11-30",
         "quota_id": "LIS-SN",
-        "Number of interviews": 3
+        "Number of interviews": 10
     },
     {
         "InterviewDate": "2026-11-30",
@@ -189508,12 +189533,17 @@ let destAirlines_statistics  = `[
     {
         "InterviewDate": "2026-11-30",
         "quota_id": "MAD-UX",
-        "Number of interviews": 6
+        "Number of interviews": 8
     },
     {
         "InterviewDate": "2026-11-30",
         "quota_id": "ORD-UA",
         "Number of interviews": 6
+    },
+    {
+        "InterviewDate": "2026-11-30",
+        "quota_id": "OSL-SK",
+        "Number of interviews": 11
     },
     {
         "InterviewDate": "2026-11-30",
