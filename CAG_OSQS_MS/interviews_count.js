@@ -3,7 +3,7 @@ let interview_statistics  = `[
         "InterviewDate": "2026-10-24",
         "quota_id": "7-Eleven (T4)\u2666TERMINAL 4\u2666Airside\u2666#02-240\u2666CS",
         "Number of interviews": 1,
-        "download_time": "30-11-2026 15:02:54"
+        "download_time": "30-11-2026 16:09:53"
     },
     {
         "InterviewDate": "2026-10-24",
@@ -4198,6 +4198,11 @@ let interview_statistics  = `[
     {
         "InterviewDate": "2026-11-30",
         "quota_id": "Polo Ralph Lauren\u2666TERMINAL 2\u2666Airside\u2666#02-225-04\u2666LX",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-11-30",
+        "quota_id": "Premises F - Baggage Storage by Smarte Carte\u2666TERMINAL 3\u2666Airside\u2666#02-68/69\u2666BS",
         "Number of interviews": 1
     },
     {
