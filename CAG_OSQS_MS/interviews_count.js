@@ -3,7 +3,7 @@ let interview_statistics  = `[
         "InterviewDate": "2026-10-24",
         "quota_id": "7-Eleven (T4)\u2666TERMINAL 4\u2666Airside\u2666#02-240\u2666CS",
         "Number of interviews": 1,
-        "download_time": "30-11-2026 18:21:14"
+        "download_time": "30-11-2026 19:25:48"
     },
     {
         "InterviewDate": "2026-10-24",
@@ -4132,6 +4132,11 @@ let interview_statistics  = `[
     },
     {
         "InterviewDate": "2026-11-30",
+        "quota_id": "Burger King\u2666TERMINAL 3\u2666Airside\u2666#03-13\u2666FBA",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-11-30",
         "quota_id": "Charles & Keith\u2666TERMINAL 2\u2666Airside\u2666#02-234 (#026-057)\u2666MP",
         "Number of interviews": 1
     },
@@ -4237,6 +4242,11 @@ let interview_statistics  = `[
     },
     {
         "InterviewDate": "2026-11-30",
+        "quota_id": "Singapore Food Street\u2666TERMINAL 3\u2666Airside\u2666#03-011\u2666FBA",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-11-30",
         "quota_id": "The Coffee Bean & Tea Leaf\u2666TERMINAL 3\u2666Airside\u2666#02-K4\u2666FBA",
         "Number of interviews": 1
     },
@@ -4248,6 +4258,11 @@ let interview_statistics  = `[
     {
         "InterviewDate": "2026-11-30",
         "quota_id": "The Planet Traveller\u2666TERMINAL 2\u2666Airside\u2666#02-225-02\u2666MP",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-11-30",
+        "quota_id": "Time Emporium (DTN)\u2666TERMINAL 3\u2666Airside\u2666#02-51\u2666LX",
         "Number of interviews": 1
     },
     {
