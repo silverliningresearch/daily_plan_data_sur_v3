@@ -3,7 +3,7 @@ let destAirlines_statistics  = `[
         "InterviewDate": "2023-04-01",
         "quota_id": "EWR-UA",
         "Number of interviews": 2,
-        "download_time": "30-11-2026 17:52:08"
+        "download_time": "30-11-2026 19:03:20"
     },
     {
         "InterviewDate": "2023-04-01",
@@ -189472,6 +189472,11 @@ let destAirlines_statistics  = `[
     },
     {
         "InterviewDate": "2026-11-30",
+        "quota_id": "ATH-A3",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-11-30",
         "quota_id": "BCN-VY",
         "Number of interviews": 7
     },
@@ -189518,7 +189523,12 @@ let destAirlines_statistics  = `[
     {
         "InterviewDate": "2026-11-30",
         "quota_id": "FRA-SN",
-        "Number of interviews": 31
+        "Number of interviews": 37
+    },
+    {
+        "InterviewDate": "2026-11-30",
+        "quota_id": "HEL-AY",
+        "Number of interviews": 5
     },
     {
         "InterviewDate": "2026-11-30",
