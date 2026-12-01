@@ -3,7 +3,7 @@ let interview_statistics  = `[
         "InterviewDate": "2026-10-24",
         "quota_id": "7-Eleven (T4)\u2666TERMINAL 4\u2666Airside\u2666#02-240\u2666CS",
         "Number of interviews": 1,
-        "download_time": "01-12-2026 22:10:55"
+        "download_time": "01-12-2026 23:15:31"
     },
     {
         "InterviewDate": "2026-10-24",
@@ -4357,6 +4357,11 @@ let interview_statistics  = `[
     },
     {
         "InterviewDate": "2026-12-01",
+        "quota_id": "Garrett Popcorn\u2666TERMINAL 3\u2666Airside\u266602-43A\u2666CCD",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-01",
         "quota_id": "Guardian (Premises A) (T3 DTN)\u2666TERMINAL 3\u2666Airside\u2666#02-66\u2666PH",
         "Number of interviews": 1
     },
@@ -4388,6 +4393,11 @@ let interview_statistics  = `[
     {
         "InterviewDate": "2026-12-01",
         "quota_id": "Lego\u2666TERMINAL 3\u2666Airside\u2666#02-55\u2666CT",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-01",
+        "quota_id": "L\u00e4derach\u2666TERMINAL 3\u2666Airside\u266602-K13R\u2666CCD",
         "Number of interviews": 1
     },
     {
