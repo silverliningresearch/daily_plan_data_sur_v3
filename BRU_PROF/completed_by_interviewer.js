@@ -3,7 +3,7 @@ let completed_by_interviewer = `[
         "InterviewerID": 1,
         "Interview_Date": "2023-04-03",
         "completed_interviews": 51,
-        "download_time": "01-12-2026 06:15:58"
+        "download_time": "01-12-2026 07:25:41"
     },
     {
         "InterviewerID": 1,
@@ -8596,6 +8596,11 @@ let completed_by_interviewer = `[
         "completed_interviews": 41
     },
     {
+        "InterviewerID": 4,
+        "Interview_Date": "2026-12-01",
+        "completed_interviews": 4
+    },
+    {
         "InterviewerID": 5,
         "Interview_Date": "2023-04-05",
         "completed_interviews": 38
@@ -12769,6 +12774,11 @@ let completed_by_interviewer = `[
         "InterviewerID": 9,
         "Interview_Date": "2026-11-26",
         "completed_interviews": 88
+    },
+    {
+        "InterviewerID": 9,
+        "Interview_Date": "2026-12-01",
+        "completed_interviews": 3
     },
     {
         "InterviewerID": 10,
