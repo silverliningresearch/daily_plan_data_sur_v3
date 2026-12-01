@@ -4,7 +4,7 @@ let interview_statistics = `[
         "Dest": "LHR",
         "AirlineCode": "BA",
         "completed_interviews": 19,
-        "download_time": "01-12-2026 12:49:16"
+        "download_time": "01-12-2026 13:56:38"
     },
     {
         "Interview_Date": "2023-01-21",
@@ -59744,6 +59744,12 @@ let interview_statistics = `[
     },
     {
         "Interview_Date": "2026-12-01",
+        "Dest": "BRI",
+        "AirlineCode": "FR",
+        "completed_interviews": 19
+    },
+    {
+        "Interview_Date": "2026-12-01",
         "Dest": "BRS",
         "AirlineCode": "EZY2744",
         "completed_interviews": 33
@@ -59753,6 +59759,12 @@ let interview_statistics = `[
         "Dest": "DUS",
         "AirlineCode": "EW",
         "completed_interviews": 11
+    },
+    {
+        "Interview_Date": "2026-12-01",
+        "Dest": "EIN",
+        "AirlineCode": "W6",
+        "completed_interviews": 5
     },
     {
         "Interview_Date": "2026-12-01",
