@@ -3,7 +3,7 @@ let interview_statistics  = `[
         "InterviewDate": "2026-10-24",
         "quota_id": "7-Eleven (T4)\u2666TERMINAL 4\u2666Airside\u2666#02-240\u2666CS",
         "Number of interviews": 1,
-        "download_time": "01-12-2026 18:45:34"
+        "download_time": "01-12-2026 19:50:16"
     },
     {
         "InterviewDate": "2026-10-24",
@@ -4347,6 +4347,11 @@ let interview_statistics  = `[
     },
     {
         "InterviewDate": "2026-12-01",
+        "quota_id": "Discover Singapore (Premises E) (T3 DTN)\u2666TERMINAL 3\u2666Airside\u2666#02-63\u2666SV",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-01",
         "quota_id": "Guardian\u2666TERMINAL 1\u2666Airside\u2666#02-69\u2666PH",
         "Number of interviews": 1
     },
@@ -4373,6 +4378,16 @@ let interview_statistics  = `[
     {
         "InterviewDate": "2026-12-01",
         "quota_id": "Perfumes & Cosmetics (T3 DTN)\u2666TERMINAL 3\u2666Airside\u2666#02-58\u2666PC",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-01",
+        "quota_id": "Sony\u2666TERMINAL 3\u2666Airside\u2666#02-62\u2666EL",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-01",
+        "quota_id": "Sprint-Cass (T3 DTN)\u2666TERMINAL 3\u2666Airside\u2666#02-61\u2666EL",
         "Number of interviews": 1
     },
     {
