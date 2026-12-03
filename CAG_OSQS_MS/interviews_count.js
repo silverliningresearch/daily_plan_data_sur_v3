@@ -3,7 +3,7 @@ let interview_statistics  = `[
         "InterviewDate": "2026-10-24",
         "quota_id": "7-Eleven (T4)\u2666TERMINAL 4\u2666Airside\u2666#02-240\u2666CS",
         "Number of interviews": 1,
-        "download_time": "03-12-2026 10:44:44"
+        "download_time": "03-12-2026 11:52:10"
     },
     {
         "InterviewDate": "2026-10-24",
@@ -4503,6 +4503,31 @@ let interview_statistics  = `[
     {
         "InterviewDate": "2026-12-02",
         "quota_id": "Travelex T3 DCI Central\u2666TERMINAL 3\u2666Landside\u2666#02-82\u2666MC",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-03",
+        "quota_id": "KOPITIAM\u2666TERMINAL 4\u2666Landside\u2666#02-205\u2666FBL",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-03",
+        "quota_id": "LT T4 DT South (walkthrough)\u2666TERMINAL 4\u2666Airside\u2666#02-25\u2666LT",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-03",
+        "quota_id": "Perfumes & Cosmetics\u2666TERMINAL 4\u2666Airside\u2666#02-24\u2666PC",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-03",
+        "quota_id": "The Cocoa Trees (Premises D)\u2666TERMINAL 4\u2666Airside\u2666#02-26\u2666CCD",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-03",
+        "quota_id": "Time Emporium\u2666TERMINAL 4\u2666Airside\u2666#02-27\u2666LX",
         "Number of interviews": 1
     }
 ]    
