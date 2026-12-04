@@ -3,7 +3,7 @@ let interview_statistics  = `[
         "InterviewDate": "2026-10-24",
         "quota_id": "7-Eleven (T4)\u2666TERMINAL 4\u2666Airside\u2666#02-240\u2666CS",
         "Number of interviews": 1,
-        "download_time": "04-12-2026 20:53:03"
+        "download_time": "04-12-2026 22:06:33"
     },
     {
         "InterviewDate": "2026-10-24",
@@ -4592,6 +4592,11 @@ let interview_statistics  = `[
     },
     {
         "InterviewDate": "2026-12-04",
+        "quota_id": "Discover Singapore (T2 DTN)\u2666TERMINAL 2\u2666Airside\u2666#02-402\u2666SV",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-04",
         "quota_id": "Eu Yan Sang\u2666TERMINAL 2\u2666Airside\u2666#02-246\u2666PH",
         "Number of interviews": 1
     },
@@ -4658,7 +4663,7 @@ let interview_statistics  = `[
     {
         "InterviewDate": "2026-12-04",
         "quota_id": "Perfumes & Cosmetics (T2 DTN)\u2666TERMINAL 2\u2666Airside\u2666#02-400 (#027-027E)\u2666PC",
-        "Number of interviews": 1
+        "Number of interviews": 2
     },
     {
         "InterviewDate": "2026-12-04",
