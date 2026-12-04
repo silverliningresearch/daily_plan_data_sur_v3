@@ -3,7 +3,7 @@ let interview_statistics  = `[
         "InterviewDate": "2026-10-24",
         "quota_id": "7-Eleven (T4)\u2666TERMINAL 4\u2666Airside\u2666#02-240\u2666CS",
         "Number of interviews": 1,
-        "download_time": "04-12-2026 19:41:36"
+        "download_time": "04-12-2026 20:53:03"
     },
     {
         "InterviewDate": "2026-10-24",
@@ -4577,6 +4577,11 @@ let interview_statistics  = `[
     },
     {
         "InterviewDate": "2026-12-04",
+        "quota_id": "Bengawan Solo\u2666TERMINAL 2\u2666Airside\u2666#026-096-01\u2666CCD",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-04",
         "quota_id": "Beyond The Vines\u2666TERMINAL 2\u2666Airside\u2666#02-239\u2666MP",
         "Number of interviews": 1
     },
@@ -4597,12 +4602,32 @@ let interview_statistics  = `[
     },
     {
         "InterviewDate": "2026-12-04",
+        "quota_id": "Garrett Popcorn\u2666TERMINAL 2\u2666Airside\u266602-152\u2666CCD",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-04",
+        "quota_id": "Giordano\u2666TERMINAL 2\u2666Airside\u2666#026-096 (#02-160)\u2666MP",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-04",
+        "quota_id": "KOPITIAM\u2666TERMINAL 3\u2666Landside\u2666#B2-03\u2666FBL",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-04",
         "quota_id": "LT T2 DT North\u2666TERMINAL 2\u2666Airside\u2666#02-401\u2666LT",
         "Number of interviews": 1
     },
     {
         "InterviewDate": "2026-12-04",
         "quota_id": "LT T2 Duplex\u2666TERMINAL 2\u2666Airside\u2666#02-167 & #03-189\u2666LT",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-04",
+        "quota_id": "LT T3 DT North\u2666TERMINAL 3\u2666Airside\u2666#02-65\u2666LT",
         "Number of interviews": 1
     },
     {
@@ -4658,6 +4683,11 @@ let interview_statistics  = `[
     {
         "InterviewDate": "2026-12-04",
         "quota_id": "Prada\u2666TERMINAL 2\u2666Airside\u2666#026-072 (#02-229)\u2666LX",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-04",
+        "quota_id": "The Cocoa Trees (Premises B3) (T2 DTN, near E20)\u2666TERMINAL 2\u2666Airside\u2666#02-403\u2666CCD",
         "Number of interviews": 1
     },
     {
