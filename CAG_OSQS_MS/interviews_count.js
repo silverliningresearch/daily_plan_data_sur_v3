@@ -3,7 +3,7 @@ let interview_statistics  = `[
         "InterviewDate": "2026-10-24",
         "quota_id": "7-Eleven (T4)\u2666TERMINAL 4\u2666Airside\u2666#02-240\u2666CS",
         "Number of interviews": 1,
-        "download_time": "04-12-2026 16:24:49"
+        "download_time": "04-12-2026 17:29:54"
     },
     {
         "InterviewDate": "2026-10-24",
@@ -4577,7 +4577,17 @@ let interview_statistics  = `[
     },
     {
         "InterviewDate": "2026-12-04",
+        "quota_id": "Eu Yan Sang\u2666TERMINAL 2\u2666Airside\u2666#02-246\u2666PH",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-04",
         "quota_id": "Foodies' Clan\u2666TERMINAL 2\u2666Landside\u2666#0610-ASC\u2666FBL",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-04",
+        "quota_id": "LT T2 DT North\u2666TERMINAL 2\u2666Airside\u2666#02-401\u2666LT",
         "Number of interviews": 1
     },
     {
@@ -4603,6 +4613,11 @@ let interview_statistics  = `[
     {
         "InterviewDate": "2026-12-04",
         "quota_id": "Perfumes & Cosmetics (T2 ABS)\u2666TERMINAL 2\u2666Airside\u2666#01-177\u2666PC",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-04",
+        "quota_id": "Perfumes & Cosmetics (T2 DTN)\u2666TERMINAL 2\u2666Airside\u2666#02-400 (#027-027E)\u2666PC",
         "Number of interviews": 1
     },
     {
