@@ -5,7 +5,7 @@ let location_count = `[
         "Location": "T1-A/E04",
         "Exit_belt": "Baggage belts",
         "completed_interviews": 7,
-        "download_time": "04-12-2026 02:21:18"
+        "download_time": "04-12-2026 03:35:44"
     },
     {
         "Year": "2026",
