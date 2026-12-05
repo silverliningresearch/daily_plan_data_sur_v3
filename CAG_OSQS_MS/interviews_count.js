@@ -3,7 +3,7 @@ let interview_statistics  = `[
         "InterviewDate": "2026-10-24",
         "quota_id": "7-Eleven (T4)\u2666TERMINAL 4\u2666Airside\u2666#02-240\u2666CS",
         "Number of interviews": 1,
-        "download_time": "05-12-2026 11:49:36"
+        "download_time": "05-12-2026 12:54:38"
     },
     {
         "InterviewDate": "2026-10-24",
@@ -4703,6 +4703,31 @@ let interview_statistics  = `[
     {
         "InterviewDate": "2026-12-04",
         "quota_id": "WH Smith - Premises D (Air) (T2 DTN)\u2666TERMINAL 2\u2666Airside\u2666#026-055-02A (#02-240)\u2666OW",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-05",
+        "quota_id": "Breo\u2666TERMINAL 2\u2666Airside\u2666#02-164\u2666EL",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-05",
+        "quota_id": "Fila Kids\u2666TERMINAL 2\u2666Airside\u2666#02-161\u2666CT",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-05",
+        "quota_id": "TUMI\u2666TERMINAL 2\u2666Airside\u2666#02-184\u2666MP",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-05",
+        "quota_id": "The Digital Gadgets\u2666TERMINAL 2\u2666Airside\u2666#02-182\u2666EL",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-05",
+        "quota_id": "adidas Originals\u2666TERMINAL 2\u2666Airside\u2666#02-163\u2666MP",
         "Number of interviews": 1
     }
 ]    
