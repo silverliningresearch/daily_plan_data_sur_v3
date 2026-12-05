@@ -8,7 +8,7 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "GateArea": "T2 Main E5",
         "Gate": "H46",
-        "download_time": "05-12-2026 12:29:55"
+        "download_time": "05-12-2026 13:39:27"
     },
     {
         "aodbUniqueId": "20261205752442",
@@ -791,16 +791,6 @@ let MUC_Gate_Info_arr = `[
         "Gate": "G26"
     },
     {
-        "aodbUniqueId": "20261205752505",
-        "Date": "05-12-2026",
-        "Flight": "LH 1735",
-        "Dest": "BEG",
-        "AirlineCode": "LH",
-        "terminalIdentifier": "2",
-        "GateArea": "T2 Main E5",
-        "Gate": "H24"
-    },
-    {
         "aodbUniqueId": "20261205752676",
         "Date": "05-12-2026",
         "Flight": "LH 108",
@@ -1208,7 +1198,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "VL",
         "terminalIdentifier": "2",
         "GateArea": "T2 Main E4",
-        "Gate": "G40"
+        "Gate": "G48"
     },
     {
         "aodbUniqueId": "20261205752525",
@@ -1448,17 +1438,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "VL",
         "terminalIdentifier": "2",
         "GateArea": "T2 Sat E5",
-        "Gate": "L10"
-    },
-    {
-        "aodbUniqueId": "20261205752429",
-        "Date": "05-12-2026",
-        "Flight": "UA 953",
-        "Dest": "ORD",
-        "AirlineCode": "UA",
-        "terminalIdentifier": "2",
-        "GateArea": "T2 Main E5",
-        "Gate": "H02"
+        "Gate": "L07"
     },
     {
         "aodbUniqueId": "20261205752483",
@@ -1469,6 +1449,16 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "GateArea": "T2 Main E4",
         "Gate": "G04"
+    },
+    {
+        "aodbUniqueId": "20261205752429",
+        "Date": "05-12-2026",
+        "Flight": "UA 953",
+        "Dest": "ORD",
+        "AirlineCode": "UA",
+        "terminalIdentifier": "2",
+        "GateArea": "T2 Main E5",
+        "Gate": "H02"
     },
     {
         "aodbUniqueId": "20261205752543",
@@ -1499,6 +1489,16 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "GateArea": "T2 Main E4",
         "Gate": "G04"
+    },
+    {
+        "aodbUniqueId": "20261205752635",
+        "Date": "05-12-2026",
+        "Flight": "EN 2157",
+        "Dest": "VRN",
+        "AirlineCode": "EN",
+        "terminalIdentifier": "2",
+        "GateArea": "T2 Main E4",
+        "Gate": "G22"
     },
     {
         "aodbUniqueId": "20261205752399",
@@ -1629,16 +1629,6 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "GateArea": "T2 Sat E4",
         "Gate": "K23"
-    },
-    {
-        "aodbUniqueId": "20261205752712",
-        "Date": "05-12-2026",
-        "Flight": "EN 2171",
-        "Dest": "BLQ",
-        "AirlineCode": "EN",
-        "terminalIdentifier": "2",
-        "GateArea": "T2 Main E4",
-        "Gate": "G22"
     },
     {
         "aodbUniqueId": "20261205752344",
@@ -1798,7 +1788,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
         "GateArea": "T2 Main E4",
-        "Gate": "G40"
+        "Gate": "G14"
     },
     {
         "aodbUniqueId": "20261205752878",
@@ -2041,16 +2031,6 @@ let MUC_Gate_Info_arr = `[
         "Gate": "D06"
     },
     {
-        "aodbUniqueId": "20261205752420",
-        "Date": "05-12-2026",
-        "Flight": "VL 2137",
-        "Dest": "FMO",
-        "AirlineCode": "VL",
-        "terminalIdentifier": "2",
-        "GateArea": "T2 Sat E4",
-        "Gate": "K18"
-    },
-    {
         "aodbUniqueId": "20261205752351",
         "Date": "05-12-2026",
         "Flight": "LH 2029",
@@ -2061,6 +2041,16 @@ let MUC_Gate_Info_arr = `[
         "Gate": "G18"
     },
     {
+        "aodbUniqueId": "20261205752420",
+        "Date": "05-12-2026",
+        "Flight": "VL 2137",
+        "Dest": "FMO",
+        "AirlineCode": "VL",
+        "terminalIdentifier": "2",
+        "GateArea": "T2 Sat E4",
+        "Gate": "K18"
+    },
+    {
         "aodbUniqueId": "20261205752408",
         "Date": "05-12-2026",
         "Flight": "BT 225",
@@ -2068,7 +2058,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "BT",
         "terminalIdentifier": "2",
         "GateArea": "T2 Main E4",
-        "Gate": "G48"
+        "Gate": "G40"
     },
     {
         "aodbUniqueId": "20261205752611",

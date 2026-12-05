@@ -3,7 +3,7 @@ let interview_statistics  = `[
         "InterviewDate": "2026-10-24",
         "quota_id": "7-Eleven (T4)\u2666TERMINAL 4\u2666Airside\u2666#02-240\u2666CS",
         "Number of interviews": 1,
-        "download_time": "05-12-2026 19:28:09"
+        "download_time": "05-12-2026 20:38:49"
     },
     {
         "InterviewDate": "2026-10-24",
@@ -4727,6 +4727,11 @@ let interview_statistics  = `[
     },
     {
         "InterviewDate": "2026-12-05",
+        "quota_id": "Buk Chang Dong Soon Tofu\u2666TERMINAL 2\u2666Airside\u2666#02-K12\u2666FBA",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-05",
         "quota_id": "Changi Transit Hotel\u2666TERMINAL 2\u2666Airside\u2666#03-175/176/177\u2666HL",
         "Number of interviews": 1
     },
@@ -4737,12 +4742,22 @@ let interview_statistics  = `[
     },
     {
         "InterviewDate": "2026-12-05",
+        "quota_id": "Encik Tan\u2666TERMINAL 2\u2666Airside\u2666#02-K08\u2666FBA",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-05",
         "quota_id": "Fila Kids\u2666TERMINAL 2\u2666Airside\u2666#02-161\u2666CT",
         "Number of interviews": 1
     },
     {
         "InterviewDate": "2026-12-05",
         "quota_id": "GOPIZZA\u2666TERMINAL 2\u2666Airside\u2666#02-K15\u2666FBA",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-05",
+        "quota_id": "Ippudo Express\u2666TERMINAL 2\u2666Airside\u2666#02-K10\u2666FBA",
         "Number of interviews": 1
     },
     {
@@ -4793,6 +4808,11 @@ let interview_statistics  = `[
     {
         "InterviewDate": "2026-12-05",
         "quota_id": "The Digital Gadgets\u2666TERMINAL 2\u2666Airside\u2666#02-182\u2666EL",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-05",
+        "quota_id": "The Hainan Story Coffee & Toast\u2666TERMINAL 2\u2666Airside\u2666#02-K11\u2666FBA",
         "Number of interviews": 1
     },
     {
