@@ -3,7 +3,7 @@ let interview_statistics  = `[
         "InterviewDate": "2026-10-24",
         "quota_id": "7-Eleven (T4)\u2666TERMINAL 4\u2666Airside\u2666#02-240\u2666CS",
         "Number of interviews": 1,
-        "download_time": "05-12-2026 13:58:52"
+        "download_time": "05-12-2026 15:03:33"
     },
     {
         "InterviewDate": "2026-10-24",
@@ -4717,12 +4717,32 @@ let interview_statistics  = `[
     },
     {
         "InterviewDate": "2026-12-05",
+        "quota_id": "Changi Transit Hotel\u2666TERMINAL 2\u2666Airside\u2666#03-175/176/177\u2666HL",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-05",
         "quota_id": "Fila Kids\u2666TERMINAL 2\u2666Airside\u2666#02-161\u2666CT",
         "Number of interviews": 1
     },
     {
         "InterviewDate": "2026-12-05",
+        "quota_id": "LT T2 Arrival North\u2666TERMINAL 2\u2666Airside\u2666#01-151\u2666LT",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-05",
         "quota_id": "LT T2 DT North\u2666TERMINAL 2\u2666Airside\u2666#02-401\u2666LT",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-05",
+        "quota_id": "Perfumes & Cosmetics (T2 ABN)\u2666TERMINAL 2\u2666Airside\u2666#01-150\u2666PC",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-05",
+        "quota_id": "Smarte Carte Premises D (T2 Airside)\u2666TERMINAL 2\u2666Airside\u2666#02-242\u2666BS",
         "Number of interviews": 1
     },
     {
