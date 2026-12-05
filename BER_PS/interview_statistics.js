@@ -3,7 +3,7 @@ let interview_statistics = `[
         "InterviewDate": "2024-01-03",
         "quota_id": "AMS - KLM Royal Dutch Airlines",
         "Number of interviews": 2,
-        "download_time": "05-12-2026 01:14:38"
+        "download_time": "05-12-2026 02:28:51"
     },
     {
         "InterviewDate": "2024-01-03",
