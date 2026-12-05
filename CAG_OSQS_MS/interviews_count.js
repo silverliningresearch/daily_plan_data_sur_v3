@@ -3,7 +3,7 @@ let interview_statistics  = `[
         "InterviewDate": "2026-10-24",
         "quota_id": "7-Eleven (T4)\u2666TERMINAL 4\u2666Airside\u2666#02-240\u2666CS",
         "Number of interviews": 1,
-        "download_time": "05-12-2026 16:08:21"
+        "download_time": "05-12-2026 17:17:21"
     },
     {
         "InterviewDate": "2026-10-24",
@@ -4753,6 +4753,11 @@ let interview_statistics  = `[
     {
         "InterviewDate": "2026-12-05",
         "quota_id": "Perfumes & Cosmetics (T2 DTC)\u2666TERMINAL 2\u2666Airside\u2666#02-174 (#026-103E)\u2666PC",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-05",
+        "quota_id": "Singapore Food Street\u2666TERMINAL 3\u2666Airside\u2666#03-011\u2666FBA",
         "Number of interviews": 1
     },
     {

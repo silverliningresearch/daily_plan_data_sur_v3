@@ -5,7 +5,7 @@ let location_count = `[
         "Location": "T1-A/E04",
         "Exit_belt": "Baggage belts",
         "completed_interviews": 7,
-        "download_time": "05-12-2026 09:09:03"
+        "download_time": "05-12-2026 10:18:51"
     },
     {
         "Year": "2026",
@@ -1286,21 +1286,21 @@ let location_count = `[
         "Month": "12",
         "Location": "T2",
         "Exit_belt": "Baggage belts",
-        "completed_interviews": 16
+        "completed_interviews": 22
     },
     {
         "Year": "2026",
         "Month": "12",
         "Location": "T2",
         "Exit_belt": "Exit",
-        "completed_interviews": 8
+        "completed_interviews": 10
     },
     {
         "Year": "2026",
         "Month": "12",
         "Location": "T2",
         "Exit_belt": "Landside",
-        "completed_interviews": 8
+        "completed_interviews": 11
     }
 ]    
 
