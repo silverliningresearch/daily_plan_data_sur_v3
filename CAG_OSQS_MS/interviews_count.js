@@ -3,7 +3,7 @@ let interview_statistics  = `[
         "InterviewDate": "2026-10-24",
         "quota_id": "7-Eleven (T4)\u2666TERMINAL 4\u2666Airside\u2666#02-240\u2666CS",
         "Number of interviews": 1,
-        "download_time": "05-12-2026 15:03:33"
+        "download_time": "05-12-2026 16:08:21"
     },
     {
         "InterviewDate": "2026-10-24",
@@ -4707,6 +4707,11 @@ let interview_statistics  = `[
     },
     {
         "InterviewDate": "2026-12-05",
+        "quota_id": "Ambassador Transit Lounge\u2666TERMINAL 2\u2666Airside\u2666#036-123&123-A\u2666HL",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-05",
         "quota_id": "Bacha Coffee (DTN)\u2666TERMINAL 2\u2666Airside\u2666#02-236\u2666CCD",
         "Number of interviews": 1
     },
@@ -4737,7 +4742,17 @@ let interview_statistics  = `[
     },
     {
         "InterviewDate": "2026-12-05",
+        "quota_id": "Liquor & Tobacco (T2 Arrival South)\u2666TERMINAL 2\u2666Airside\u2666#01-176\u2666LT",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-05",
         "quota_id": "Perfumes & Cosmetics (T2 ABN)\u2666TERMINAL 2\u2666Airside\u2666#01-150\u2666PC",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-05",
+        "quota_id": "Perfumes & Cosmetics (T2 DTC)\u2666TERMINAL 2\u2666Airside\u2666#02-174 (#026-103E)\u2666PC",
         "Number of interviews": 1
     },
     {
@@ -4758,6 +4773,11 @@ let interview_statistics  = `[
     {
         "InterviewDate": "2026-12-05",
         "quota_id": "adidas Originals\u2666TERMINAL 2\u2666Airside\u2666#02-163\u2666MP",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-05",
+        "quota_id": "iStudio\u2666TERMINAL 2\u2666Airside\u2666#02-238\u2666EL",
         "Number of interviews": 1
     }
 ]    
