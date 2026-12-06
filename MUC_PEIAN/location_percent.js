@@ -5,7 +5,7 @@ let location_percent = `[
         "Location": "T1-A/E04",
         "Exit_belt": "Baggage belts",
         "Percentage": 78,
-        "download_time": "06-12-2026 22:41:43"
+        "download_time": "06-12-2026 23:46:16"
     },
     {
         "Year": "2026",
