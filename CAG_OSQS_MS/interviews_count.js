@@ -3,7 +3,7 @@ let interview_statistics  = `[
         "InterviewDate": "2026-10-24",
         "quota_id": "7-Eleven (T4)\u2666TERMINAL 4\u2666Airside\u2666#02-240\u2666CS",
         "Number of interviews": 1,
-        "download_time": "06-12-2026 13:15:46"
+        "download_time": "06-12-2026 14:18:31"
     },
     {
         "InterviewDate": "2026-10-24",
@@ -4852,12 +4852,22 @@ let interview_statistics  = `[
     },
     {
         "InterviewDate": "2026-12-06",
+        "quota_id": "Discover Singapore\u2666TERMINAL 4\u2666Airside\u2666#02-73/74/75/76/77\u2666SV",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-06",
         "quota_id": "Irvin's\u2666TERMINAL 4\u2666Airside\u2666#02-71\u2666CCD",
         "Number of interviews": 1
     },
     {
         "InterviewDate": "2026-12-06",
         "quota_id": "LT T4 DT North\u2666TERMINAL 4\u2666Airside\u2666#02-57\u2666LT",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-06",
+        "quota_id": "Lego\u2666TERMINAL 4\u2666Airside\u2666#02-48\u2666CT",
         "Number of interviews": 1
     },
     {
@@ -4877,6 +4887,11 @@ let interview_statistics  = `[
     },
     {
         "InterviewDate": "2026-12-06",
+        "quota_id": "Sparkle\u2666TERMINAL 4\u2666Airside\u2666#02-63\u2666CT",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-06",
         "quota_id": "Taste Singapore\u2666TERMINAL 4\u2666Airside\u2666#02-72\u2666CCD",
         "Number of interviews": 1
     },
@@ -4888,6 +4903,11 @@ let interview_statistics  = `[
     {
         "InterviewDate": "2026-12-06",
         "quota_id": "Time Emporium\u2666TERMINAL 4\u2666Airside\u2666#02-27\u2666LX",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-06",
+        "quota_id": "acme de la vie\u2666TERMINAL 4\u2666Airside\u2666#02-45\u2666MP",
         "Number of interviews": 1
     },
     {
