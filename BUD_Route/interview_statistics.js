@@ -4,7 +4,7 @@ let interview_statistics = `[
         "Dest": "LHR",
         "AirlineCode": "BA",
         "completed_interviews": 19,
-        "download_time": "07-12-2026 12:05:24"
+        "download_time": "07-12-2026 13:08:17"
     },
     {
         "Interview_Date": "2023-01-21",
@@ -60131,6 +60131,18 @@ let interview_statistics = `[
         "Dest": "WAW",
         "AirlineCode": "W6",
         "completed_interviews": 22
+    },
+    {
+        "Interview_Date": "2026-12-07",
+        "Dest": "NCE",
+        "AirlineCode": "W6",
+        "completed_interviews": 1
+    },
+    {
+        "Interview_Date": "2026-12-07",
+        "Dest": "OTP",
+        "AirlineCode": "RO",
+        "completed_interviews": 6
     }
 ]    
 
