@@ -3,7 +3,7 @@ let interview_statistics = `[
         "InterviewDate": "2024-10-01",
         "quota_id": "SV-AHB",
         "Number of interviews": 1,
-        "download_time": "07-12-2026 10:55:22"
+        "download_time": "07-12-2026 12:00:43"
     },
     {
         "InterviewDate": "2024-10-01",
@@ -44797,6 +44797,11 @@ let interview_statistics = `[
     },
     {
         "InterviewDate": "2026-12-07",
+        "quota_id": "SM-ATZ",
+        "Number of interviews": 3
+    },
+    {
+        "InterviewDate": "2026-12-07",
         "quota_id": "SM-CAI",
         "Number of interviews": 3
     },
@@ -44808,7 +44813,7 @@ let interview_statistics = `[
     {
         "InterviewDate": "2026-12-07",
         "quota_id": "FZ-DXB",
-        "Number of interviews": 1
+        "Number of interviews": 3
     },
     {
         "InterviewDate": "2026-12-07",
