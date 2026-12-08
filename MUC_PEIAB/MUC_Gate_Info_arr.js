@@ -8,7 +8,7 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "GateArea": "T2 Sat E4",
         "Gate": "K16",
-        "download_time": "08-12-2026 03:06:14"
+        "download_time": "08-12-2026 04:12:51"
     },
     {
         "aodbUniqueId": "20261208761564",
@@ -29,6 +29,16 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "GateArea": "T2 Main E5",
         "Gate": "H38"
+    },
+    {
+        "aodbUniqueId": "20261208762207",
+        "Date": "08-12-2026",
+        "Flight": "LH 453",
+        "Dest": "LAX",
+        "AirlineCode": "LH",
+        "terminalIdentifier": "2",
+        "GateArea": "T2 Sat E5",
+        "Gate": "L13"
     },
     {
         "aodbUniqueId": "20261208761857",
@@ -681,16 +691,6 @@ let MUC_Gate_Info_arr = `[
         "Gate": "D06"
     },
     {
-        "aodbUniqueId": "20261208762207",
-        "Date": "08-12-2026",
-        "Flight": "LH 453",
-        "Dest": "LAX",
-        "AirlineCode": "LH",
-        "terminalIdentifier": "2",
-        "GateArea": "T2 Sat E5",
-        "Gate": "L13"
-    },
-    {
         "aodbUniqueId": "20261208762209",
         "Date": "08-12-2026",
         "Flight": "LH 116",
@@ -1059,6 +1059,16 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "GateArea": "T2 Sat E4",
         "Gate": "K12"
+    },
+    {
+        "aodbUniqueId": "20261208761757",
+        "Date": "08-12-2026",
+        "Flight": "LH 2067",
+        "Dest": "HAM",
+        "AirlineCode": "LH",
+        "terminalIdentifier": "2",
+        "GateArea": "T2 Main E4",
+        "Gate": "G20"
     },
     {
         "aodbUniqueId": "20261208761759",
