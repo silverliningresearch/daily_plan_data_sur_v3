@@ -4,7 +4,7 @@ let interview_statistics = `[
         "Dest": "LHR",
         "AirlineCode": "BA",
         "completed_interviews": 19,
-        "download_time": "08-12-2026 08:35:20"
+        "download_time": "08-12-2026 09:12:30"
     },
     {
         "Interview_Date": "2023-01-21",
@@ -55256,21 +55256,171 @@ let interview_statistics = `[
     },
     {
         "Interview_Date": "2026-09-30",
+        "Dest": "AGP",
+        "AirlineCode": "FR",
+        "completed_interviews": 16
+    },
+    {
+        "Interview_Date": "2026-09-30",
+        "Dest": "ALC",
+        "AirlineCode": "FR",
+        "completed_interviews": 19
+    },
+    {
+        "Interview_Date": "2026-09-30",
         "Dest": "AMS",
         "AirlineCode": "KL",
-        "completed_interviews": 2
+        "completed_interviews": 8
+    },
+    {
+        "Interview_Date": "2026-09-30",
+        "Dest": "ARN",
+        "AirlineCode": "D8",
+        "completed_interviews": 56
+    },
+    {
+        "Interview_Date": "2026-09-30",
+        "Dest": "ATH",
+        "AirlineCode": "A3",
+        "completed_interviews": 6
+    },
+    {
+        "Interview_Date": "2026-09-30",
+        "Dest": "BCN",
+        "AirlineCode": "FR",
+        "completed_interviews": 15
+    },
+    {
+        "Interview_Date": "2026-09-30",
+        "Dest": "BCN",
+        "AirlineCode": "W6",
+        "completed_interviews": 16
+    },
+    {
+        "Interview_Date": "2026-09-30",
+        "Dest": "BER",
+        "AirlineCode": "FR",
+        "completed_interviews": 17
+    },
+    {
+        "Interview_Date": "2026-09-30",
+        "Dest": "BER",
+        "AirlineCode": "W6",
+        "completed_interviews": 12
+    },
+    {
+        "Interview_Date": "2026-09-30",
+        "Dest": "BHX",
+        "AirlineCode": "LS",
+        "completed_interviews": 10
+    },
+    {
+        "Interview_Date": "2026-09-30",
+        "Dest": "BIO",
+        "AirlineCode": "W6",
+        "completed_interviews": 13
+    },
+    {
+        "Interview_Date": "2026-09-30",
+        "Dest": "BLQ",
+        "AirlineCode": "FR",
+        "completed_interviews": 14
+    },
+    {
+        "Interview_Date": "2026-09-30",
+        "Dest": "BOD",
+        "AirlineCode": "EJU1850",
+        "completed_interviews": 10
+    },
+    {
+        "Interview_Date": "2026-09-30",
+        "Dest": "BRU",
+        "AirlineCode": "SN",
+        "completed_interviews": 39
+    },
+    {
+        "Interview_Date": "2026-09-30",
+        "Dest": "BSL",
+        "AirlineCode": "EZS1218",
+        "completed_interviews": 10
+    },
+    {
+        "Interview_Date": "2026-09-30",
+        "Dest": "BVA",
+        "AirlineCode": "FR",
+        "completed_interviews": 22
+    },
+    {
+        "Interview_Date": "2026-09-30",
+        "Dest": "CAN",
+        "AirlineCode": "CZ",
+        "completed_interviews": 29
     },
     {
         "Interview_Date": "2026-09-30",
         "Dest": "CDG",
         "AirlineCode": "AF",
+        "completed_interviews": 40
+    },
+    {
+        "Interview_Date": "2026-09-30",
+        "Dest": "CDG",
+        "AirlineCode": "EJU4686",
+        "completed_interviews": 32
+    },
+    {
+        "Interview_Date": "2026-09-30",
+        "Dest": "CFU",
+        "AirlineCode": "FR",
+        "completed_interviews": 9
+    },
+    {
+        "Interview_Date": "2026-09-30",
+        "Dest": "CHQ",
+        "AirlineCode": "FR",
+        "completed_interviews": 9
+    },
+    {
+        "Interview_Date": "2026-09-30",
+        "Dest": "CIA",
+        "AirlineCode": "FR",
+        "completed_interviews": 27
+    },
+    {
+        "Interview_Date": "2026-09-30",
+        "Dest": "CKG",
+        "AirlineCode": "CA",
         "completed_interviews": 10
+    },
+    {
+        "Interview_Date": "2026-09-30",
+        "Dest": "CPH",
+        "AirlineCode": "D8",
+        "completed_interviews": 78
+    },
+    {
+        "Interview_Date": "2026-09-30",
+        "Dest": "CPH",
+        "AirlineCode": "FR",
+        "completed_interviews": 11
+    },
+    {
+        "Interview_Date": "2026-09-30",
+        "Dest": "CPH",
+        "AirlineCode": "SK",
+        "completed_interviews": 6
+    },
+    {
+        "Interview_Date": "2026-09-30",
+        "Dest": "CRL",
+        "AirlineCode": "W6",
+        "completed_interviews": 7
     },
     {
         "Interview_Date": "2026-09-30",
         "Dest": "DUS",
         "AirlineCode": "EW",
-        "completed_interviews": 11
+        "completed_interviews": 19
     },
     {
         "Interview_Date": "2026-09-30",
@@ -55282,19 +55432,187 @@ let interview_statistics = `[
         "Interview_Date": "2026-09-30",
         "Dest": "EDI",
         "AirlineCode": "FR",
-        "completed_interviews": 5
+        "completed_interviews": 29
+    },
+    {
+        "Interview_Date": "2026-09-30",
+        "Dest": "FCO",
+        "AirlineCode": "W6",
+        "completed_interviews": 4
+    },
+    {
+        "Interview_Date": "2026-09-30",
+        "Dest": "FMM",
+        "AirlineCode": "W4",
+        "completed_interviews": 19
+    },
+    {
+        "Interview_Date": "2026-09-30",
+        "Dest": "FRA",
+        "AirlineCode": "LH",
+        "completed_interviews": 14
+    },
+    {
+        "Interview_Date": "2026-09-30",
+        "Dest": "GDN",
+        "AirlineCode": "W6",
+        "completed_interviews": 14
+    },
+    {
+        "Interview_Date": "2026-09-30",
+        "Dest": "GOT",
+        "AirlineCode": "FR",
+        "completed_interviews": 7
+    },
+    {
+        "Interview_Date": "2026-09-30",
+        "Dest": "GVA",
+        "AirlineCode": "EZS1566",
+        "completed_interviews": 20
+    },
+    {
+        "Interview_Date": "2026-09-30",
+        "Dest": "HAM",
+        "AirlineCode": "EW",
+        "completed_interviews": 8
     },
     {
         "Interview_Date": "2026-09-30",
         "Dest": "HEL",
         "AirlineCode": "AY",
-        "completed_interviews": 3
+        "completed_interviews": 54
+    },
+    {
+        "Interview_Date": "2026-09-30",
+        "Dest": "HER",
+        "AirlineCode": "W6",
+        "completed_interviews": 9
+    },
+    {
+        "Interview_Date": "2026-09-30",
+        "Dest": "JTR",
+        "AirlineCode": "W6",
+        "completed_interviews": 10
+    },
+    {
+        "Interview_Date": "2026-09-30",
+        "Dest": "KEF",
+        "AirlineCode": "W6",
+        "completed_interviews": 5
+    },
+    {
+        "Interview_Date": "2026-09-30",
+        "Dest": "LIS",
+        "AirlineCode": "W6",
+        "completed_interviews": 13
+    },
+    {
+        "Interview_Date": "2026-09-30",
+        "Dest": "MAD",
+        "AirlineCode": "IB",
+        "completed_interviews": 30
+    },
+    {
+        "Interview_Date": "2026-09-30",
+        "Dest": "MAD",
+        "AirlineCode": "W6",
+        "completed_interviews": 23
+    },
+    {
+        "Interview_Date": "2026-09-30",
+        "Dest": "MAH",
+        "AirlineCode": "W6",
+        "completed_interviews": 6
+    },
+    {
+        "Interview_Date": "2026-09-30",
+        "Dest": "MLA",
+        "AirlineCode": "W6",
+        "completed_interviews": 8
+    },
+    {
+        "Interview_Date": "2026-09-30",
+        "Dest": "MUC",
+        "AirlineCode": "LH",
+        "completed_interviews": 47
+    },
+    {
+        "Interview_Date": "2026-09-30",
+        "Dest": "MXP",
+        "AirlineCode": "W4",
+        "completed_interviews": 7
+    },
+    {
+        "Interview_Date": "2026-09-30",
+        "Dest": "NAP",
+        "AirlineCode": "W4",
+        "completed_interviews": 36
+    },
+    {
+        "Interview_Date": "2026-09-30",
+        "Dest": "NTE",
+        "AirlineCode": "EJU4742",
+        "completed_interviews": 14
+    },
+    {
+        "Interview_Date": "2026-09-30",
+        "Dest": "NUE",
+        "AirlineCode": "FR",
+        "completed_interviews": 52
+    },
+    {
+        "Interview_Date": "2026-09-30",
+        "Dest": "OSL",
+        "AirlineCode": "DY",
+        "completed_interviews": 33
     },
     {
         "Interview_Date": "2026-09-30",
         "Dest": "PMI",
         "AirlineCode": "FR",
-        "completed_interviews": 6
+        "completed_interviews": 12
+    },
+    {
+        "Interview_Date": "2026-09-30",
+        "Dest": "PMO",
+        "AirlineCode": "FR",
+        "completed_interviews": 8
+    },
+    {
+        "Interview_Date": "2026-09-30",
+        "Dest": "PRG",
+        "AirlineCode": "FR",
+        "completed_interviews": 7
+    },
+    {
+        "Interview_Date": "2026-09-30",
+        "Dest": "PSA",
+        "AirlineCode": "FR",
+        "completed_interviews": 12
+    },
+    {
+        "Interview_Date": "2026-09-30",
+        "Dest": "PVG",
+        "AirlineCode": "FM",
+        "completed_interviews": 26
+    },
+    {
+        "Interview_Date": "2026-09-30",
+        "Dest": "RAK",
+        "AirlineCode": "W6",
+        "completed_interviews": 29
+    },
+    {
+        "Interview_Date": "2026-09-30",
+        "Dest": "RHO",
+        "AirlineCode": "FR",
+        "completed_interviews": 9
+    },
+    {
+        "Interview_Date": "2026-09-30",
+        "Dest": "RIX",
+        "AirlineCode": "BT",
+        "completed_interviews": 4
     },
     {
         "Interview_Date": "2026-09-30",
@@ -55304,57 +55622,57 @@ let interview_statistics = `[
     },
     {
         "Interview_Date": "2026-09-30",
+        "Dest": "SOF",
+        "AirlineCode": "FR",
+        "completed_interviews": 8
+    },
+    {
+        "Interview_Date": "2026-09-30",
+        "Dest": "STR",
+        "AirlineCode": "W6",
+        "completed_interviews": 2
+    },
+    {
+        "Interview_Date": "2026-09-30",
+        "Dest": "TFS",
+        "AirlineCode": "FR",
+        "completed_interviews": 12
+    },
+    {
+        "Interview_Date": "2026-09-30",
         "Dest": "TFS",
         "AirlineCode": "W6",
         "completed_interviews": 18
     },
     {
         "Interview_Date": "2026-09-30",
+        "Dest": "TGD",
+        "AirlineCode": "W6",
+        "completed_interviews": 18
+    },
+    {
+        "Interview_Date": "2026-09-30",
+        "Dest": "VCE",
+        "AirlineCode": "FR",
+        "completed_interviews": 16
+    },
+    {
+        "Interview_Date": "2026-09-30",
+        "Dest": "WAW",
+        "AirlineCode": "LO",
+        "completed_interviews": 5
+    },
+    {
+        "Interview_Date": "2026-09-30",
         "Dest": "ZRH",
         "AirlineCode": "LX",
-        "completed_interviews": 11
-    },
-    {
-        "Interview_Date": "2026-10-01",
-        "Dest": "BLQ",
-        "AirlineCode": "FR",
-        "completed_interviews": 14
-    },
-    {
-        "Interview_Date": "2026-10-01",
-        "Dest": "CHQ",
-        "AirlineCode": "FR",
-        "completed_interviews": 9
-    },
-    {
-        "Interview_Date": "2026-10-01",
-        "Dest": "FMM",
-        "AirlineCode": "W4",
         "completed_interviews": 19
     },
     {
-        "Interview_Date": "2026-10-01",
-        "Dest": "GVA",
-        "AirlineCode": "EZS1566",
-        "completed_interviews": 15
-    },
-    {
-        "Interview_Date": "2026-10-01",
-        "Dest": "HER",
+        "Interview_Date": "2026-09-30",
+        "Dest": "ZTH",
         "AirlineCode": "W6",
-        "completed_interviews": 9
-    },
-    {
-        "Interview_Date": "2026-10-01",
-        "Dest": "MAH",
-        "AirlineCode": "W6",
-        "completed_interviews": 6
-    },
-    {
-        "Interview_Date": "2026-10-01",
-        "Dest": "NUE",
-        "AirlineCode": "FR",
-        "completed_interviews": 21
+        "completed_interviews": 10
     },
     {
         "Interview_Date": "2026-10-01",
@@ -55369,34 +55687,10 @@ let interview_statistics = `[
         "completed_interviews": 19
     },
     {
-        "Interview_Date": "2026-10-01",
-        "Dest": "ZTH",
-        "AirlineCode": "W6",
-        "completed_interviews": 10
-    },
-    {
-        "Interview_Date": "2026-10-02",
-        "Dest": "AMS",
-        "AirlineCode": "KL",
-        "completed_interviews": 6
-    },
-    {
         "Interview_Date": "2026-10-02",
         "Dest": "AYT",
         "AirlineCode": "W6",
         "completed_interviews": 26
-    },
-    {
-        "Interview_Date": "2026-10-02",
-        "Dest": "CDG",
-        "AirlineCode": "EJU4686",
-        "completed_interviews": 16
-    },
-    {
-        "Interview_Date": "2026-10-02",
-        "Dest": "EDI",
-        "AirlineCode": "FR",
-        "completed_interviews": 24
     },
     {
         "Interview_Date": "2026-10-02",
@@ -55406,81 +55700,15 @@ let interview_statistics = `[
     },
     {
         "Interview_Date": "2026-10-02",
-        "Dest": "HEL",
-        "AirlineCode": "AY",
-        "completed_interviews": 9
-    },
-    {
-        "Interview_Date": "2026-10-02",
-        "Dest": "MUC",
-        "AirlineCode": "LH",
-        "completed_interviews": 18
-    },
-    {
-        "Interview_Date": "2026-10-02",
-        "Dest": "NAP",
-        "AirlineCode": "W4",
-        "completed_interviews": 27
-    },
-    {
-        "Interview_Date": "2026-10-02",
         "Dest": "PHL",
         "AirlineCode": "AA",
         "completed_interviews": 19
-    },
-    {
-        "Interview_Date": "2026-10-02",
-        "Dest": "ZRH",
-        "AirlineCode": "LX",
-        "completed_interviews": 8
-    },
-    {
-        "Interview_Date": "2026-10-03",
-        "Dest": "ALC",
-        "AirlineCode": "FR",
-        "completed_interviews": 7
-    },
-    {
-        "Interview_Date": "2026-10-03",
-        "Dest": "BER",
-        "AirlineCode": "FR",
-        "completed_interviews": 17
-    },
-    {
-        "Interview_Date": "2026-10-03",
-        "Dest": "CAN",
-        "AirlineCode": "CZ",
-        "completed_interviews": 29
-    },
-    {
-        "Interview_Date": "2026-10-03",
-        "Dest": "CFU",
-        "AirlineCode": "FR",
-        "completed_interviews": 9
-    },
-    {
-        "Interview_Date": "2026-10-03",
-        "Dest": "CPH",
-        "AirlineCode": "SK",
-        "completed_interviews": 6
     },
     {
         "Interview_Date": "2026-10-03",
         "Dest": "FRA",
         "AirlineCode": "DE",
         "completed_interviews": 11
-    },
-    {
-        "Interview_Date": "2026-10-03",
-        "Dest": "KEF",
-        "AirlineCode": "W6",
-        "completed_interviews": 5
-    },
-    {
-        "Interview_Date": "2026-10-03",
-        "Dest": "LIS",
-        "AirlineCode": "W6",
-        "completed_interviews": 6
     },
     {
         "Interview_Date": "2026-10-03",
@@ -55496,33 +55724,9 @@ let interview_statistics = `[
     },
     {
         "Interview_Date": "2026-10-04",
-        "Dest": "ATH",
-        "AirlineCode": "A3",
-        "completed_interviews": 6
-    },
-    {
-        "Interview_Date": "2026-10-04",
-        "Dest": "BRU",
-        "AirlineCode": "SN",
-        "completed_interviews": 10
-    },
-    {
-        "Interview_Date": "2026-10-04",
-        "Dest": "MLA",
-        "AirlineCode": "W6",
-        "completed_interviews": 8
-    },
-    {
-        "Interview_Date": "2026-10-04",
         "Dest": "PHL",
         "AirlineCode": "AA",
         "completed_interviews": 25
-    },
-    {
-        "Interview_Date": "2026-10-04",
-        "Dest": "PSA",
-        "AirlineCode": "FR",
-        "completed_interviews": 12
     },
     {
         "Interview_Date": "2026-10-05",
@@ -55532,33 +55736,9 @@ let interview_statistics = `[
     },
     {
         "Interview_Date": "2026-10-05",
-        "Dest": "ARN",
-        "AirlineCode": "D8",
-        "completed_interviews": 10
-    },
-    {
-        "Interview_Date": "2026-10-05",
         "Dest": "AYT",
         "AirlineCode": "W6",
         "completed_interviews": 23
-    },
-    {
-        "Interview_Date": "2026-10-05",
-        "Dest": "BHX",
-        "AirlineCode": "LS",
-        "completed_interviews": 10
-    },
-    {
-        "Interview_Date": "2026-10-05",
-        "Dest": "CDG",
-        "AirlineCode": "AF",
-        "completed_interviews": 12
-    },
-    {
-        "Interview_Date": "2026-10-05",
-        "Dest": "CPH",
-        "AirlineCode": "D8",
-        "completed_interviews": 11
     },
     {
         "Interview_Date": "2026-10-05",
@@ -55568,81 +55748,9 @@ let interview_statistics = `[
     },
     {
         "Interview_Date": "2026-10-05",
-        "Dest": "FRA",
-        "AirlineCode": "LH",
-        "completed_interviews": 14
-    },
-    {
-        "Interview_Date": "2026-10-05",
-        "Dest": "MUC",
-        "AirlineCode": "LH",
-        "completed_interviews": 15
-    },
-    {
-        "Interview_Date": "2026-10-05",
-        "Dest": "PVG",
-        "AirlineCode": "FM",
-        "completed_interviews": 16
-    },
-    {
-        "Interview_Date": "2026-10-05",
         "Dest": "RMI",
         "AirlineCode": "FR",
         "completed_interviews": 22
-    },
-    {
-        "Interview_Date": "2026-10-05",
-        "Dest": "WAW",
-        "AirlineCode": "LO",
-        "completed_interviews": 5
-    },
-    {
-        "Interview_Date": "2026-10-06",
-        "Dest": "ALC",
-        "AirlineCode": "FR",
-        "completed_interviews": 5
-    },
-    {
-        "Interview_Date": "2026-10-06",
-        "Dest": "BER",
-        "AirlineCode": "W6",
-        "completed_interviews": 12
-    },
-    {
-        "Interview_Date": "2026-10-06",
-        "Dest": "BRU",
-        "AirlineCode": "SN",
-        "completed_interviews": 17
-    },
-    {
-        "Interview_Date": "2026-10-06",
-        "Dest": "BSL",
-        "AirlineCode": "EZS1218",
-        "completed_interviews": 10
-    },
-    {
-        "Interview_Date": "2026-10-06",
-        "Dest": "CDG",
-        "AirlineCode": "AF",
-        "completed_interviews": 12
-    },
-    {
-        "Interview_Date": "2026-10-06",
-        "Dest": "CIA",
-        "AirlineCode": "FR",
-        "completed_interviews": 10
-    },
-    {
-        "Interview_Date": "2026-10-06",
-        "Dest": "CPH",
-        "AirlineCode": "D8",
-        "completed_interviews": 17
-    },
-    {
-        "Interview_Date": "2026-10-06",
-        "Dest": "DUS",
-        "AirlineCode": "EW",
-        "completed_interviews": 8
     },
     {
         "Interview_Date": "2026-10-06",
@@ -55655,24 +55763,6 @@ let interview_statistics = `[
         "Dest": "GOA",
         "AirlineCode": "W6",
         "completed_interviews": 7
-    },
-    {
-        "Interview_Date": "2026-10-06",
-        "Dest": "HEL",
-        "AirlineCode": "AY",
-        "completed_interviews": 19
-    },
-    {
-        "Interview_Date": "2026-10-06",
-        "Dest": "MAD",
-        "AirlineCode": "IB",
-        "completed_interviews": 15
-    },
-    {
-        "Interview_Date": "2026-10-06",
-        "Dest": "MUC",
-        "AirlineCode": "LH",
-        "completed_interviews": 14
     },
     {
         "Interview_Date": "2026-10-06",
@@ -55687,40 +55777,10 @@ let interview_statistics = `[
         "completed_interviews": 26
     },
     {
-        "Interview_Date": "2026-10-07",
-        "Dest": "MAD",
-        "AirlineCode": "W6",
-        "completed_interviews": 20
-    },
-    {
-        "Interview_Date": "2026-10-08",
-        "Dest": "AGP",
-        "AirlineCode": "FR",
-        "completed_interviews": 16
-    },
-    {
         "Interview_Date": "2026-10-08",
         "Dest": "AYT",
         "AirlineCode": "W6",
         "completed_interviews": 1
-    },
-    {
-        "Interview_Date": "2026-10-08",
-        "Dest": "BIO",
-        "AirlineCode": "W6",
-        "completed_interviews": 13
-    },
-    {
-        "Interview_Date": "2026-10-08",
-        "Dest": "CDG",
-        "AirlineCode": "AF",
-        "completed_interviews": 6
-    },
-    {
-        "Interview_Date": "2026-10-08",
-        "Dest": "CPH",
-        "AirlineCode": "D8",
-        "completed_interviews": 15
     },
     {
         "Interview_Date": "2026-10-08",
@@ -55730,57 +55790,9 @@ let interview_statistics = `[
     },
     {
         "Interview_Date": "2026-10-08",
-        "Dest": "GVA",
-        "AirlineCode": "EZS1566",
-        "completed_interviews": 5
-    },
-    {
-        "Interview_Date": "2026-10-08",
-        "Dest": "HEL",
-        "AirlineCode": "AY",
-        "completed_interviews": 10
-    },
-    {
-        "Interview_Date": "2026-10-08",
         "Dest": "ICN",
         "AirlineCode": "KE",
         "completed_interviews": 10
-    },
-    {
-        "Interview_Date": "2026-10-08",
-        "Dest": "JTR",
-        "AirlineCode": "W6",
-        "completed_interviews": 10
-    },
-    {
-        "Interview_Date": "2026-10-08",
-        "Dest": "NUE",
-        "AirlineCode": "FR",
-        "completed_interviews": 13
-    },
-    {
-        "Interview_Date": "2026-10-08",
-        "Dest": "PMI",
-        "AirlineCode": "FR",
-        "completed_interviews": 6
-    },
-    {
-        "Interview_Date": "2026-10-08",
-        "Dest": "RAK",
-        "AirlineCode": "W6",
-        "completed_interviews": 15
-    },
-    {
-        "Interview_Date": "2026-10-08",
-        "Dest": "RHO",
-        "AirlineCode": "FR",
-        "completed_interviews": 9
-    },
-    {
-        "Interview_Date": "2026-10-08",
-        "Dest": "RIX",
-        "AirlineCode": "BT",
-        "completed_interviews": 4
     },
     {
         "Interview_Date": "2026-10-08",
@@ -55796,87 +55808,15 @@ let interview_statistics = `[
     },
     {
         "Interview_Date": "2026-10-09",
-        "Dest": "BCN",
-        "AirlineCode": "W6",
-        "completed_interviews": 8
-    },
-    {
-        "Interview_Date": "2026-10-09",
-        "Dest": "BRU",
-        "AirlineCode": "SN",
-        "completed_interviews": 8
-    },
-    {
-        "Interview_Date": "2026-10-09",
-        "Dest": "BVA",
-        "AirlineCode": "FR",
-        "completed_interviews": 22
-    },
-    {
-        "Interview_Date": "2026-10-09",
-        "Dest": "CDG",
-        "AirlineCode": "EJU4686",
-        "completed_interviews": 16
-    },
-    {
-        "Interview_Date": "2026-10-09",
-        "Dest": "CIA",
-        "AirlineCode": "FR",
-        "completed_interviews": 7
-    },
-    {
-        "Interview_Date": "2026-10-09",
-        "Dest": "CKG",
-        "AirlineCode": "CA",
-        "completed_interviews": 10
-    },
-    {
-        "Interview_Date": "2026-10-09",
-        "Dest": "CPH",
-        "AirlineCode": "FR",
-        "completed_interviews": 11
-    },
-    {
-        "Interview_Date": "2026-10-09",
         "Dest": "FRA",
         "AirlineCode": "DE",
         "completed_interviews": 15
     },
     {
         "Interview_Date": "2026-10-09",
-        "Dest": "GDN",
-        "AirlineCode": "W6",
-        "completed_interviews": 14
-    },
-    {
-        "Interview_Date": "2026-10-09",
-        "Dest": "HEL",
-        "AirlineCode": "AY",
-        "completed_interviews": 13
-    },
-    {
-        "Interview_Date": "2026-10-09",
         "Dest": "ICN",
         "AirlineCode": "OZ",
         "completed_interviews": 44
-    },
-    {
-        "Interview_Date": "2026-10-09",
-        "Dest": "MAD",
-        "AirlineCode": "IB",
-        "completed_interviews": 15
-    },
-    {
-        "Interview_Date": "2026-10-09",
-        "Dest": "NTE",
-        "AirlineCode": "EJU4742",
-        "completed_interviews": 14
-    },
-    {
-        "Interview_Date": "2026-10-09",
-        "Dest": "OSL",
-        "AirlineCode": "DY",
-        "completed_interviews": 19
     },
     {
         "Interview_Date": "2026-10-10",
@@ -55892,51 +55832,9 @@ let interview_statistics = `[
     },
     {
         "Interview_Date": "2026-10-10",
-        "Dest": "RAK",
-        "AirlineCode": "W6",
-        "completed_interviews": 14
-    },
-    {
-        "Interview_Date": "2026-10-10",
         "Dest": "SUF",
         "AirlineCode": "W6",
         "completed_interviews": 14
-    },
-    {
-        "Interview_Date": "2026-10-11",
-        "Dest": "ARN",
-        "AirlineCode": "D8",
-        "completed_interviews": 19
-    },
-    {
-        "Interview_Date": "2026-10-11",
-        "Dest": "BOD",
-        "AirlineCode": "EJU1850",
-        "completed_interviews": 10
-    },
-    {
-        "Interview_Date": "2026-10-11",
-        "Dest": "BRU",
-        "AirlineCode": "SN",
-        "completed_interviews": 4
-    },
-    {
-        "Interview_Date": "2026-10-11",
-        "Dest": "CIA",
-        "AirlineCode": "FR",
-        "completed_interviews": 2
-    },
-    {
-        "Interview_Date": "2026-10-11",
-        "Dest": "CPH",
-        "AirlineCode": "D8",
-        "completed_interviews": 16
-    },
-    {
-        "Interview_Date": "2026-10-11",
-        "Dest": "FCO",
-        "AirlineCode": "W6",
-        "completed_interviews": 4
     },
     {
         "Interview_Date": "2026-10-11",
@@ -55949,42 +55847,6 @@ let interview_statistics = `[
         "Dest": "ICN",
         "AirlineCode": "OZ",
         "completed_interviews": 21
-    },
-    {
-        "Interview_Date": "2026-10-11",
-        "Dest": "LIS",
-        "AirlineCode": "W6",
-        "completed_interviews": 7
-    },
-    {
-        "Interview_Date": "2026-10-11",
-        "Dest": "MAD",
-        "AirlineCode": "W6",
-        "completed_interviews": 3
-    },
-    {
-        "Interview_Date": "2026-10-11",
-        "Dest": "PMO",
-        "AirlineCode": "FR",
-        "completed_interviews": 8
-    },
-    {
-        "Interview_Date": "2026-10-11",
-        "Dest": "PVG",
-        "AirlineCode": "FM",
-        "completed_interviews": 10
-    },
-    {
-        "Interview_Date": "2026-10-11",
-        "Dest": "SOF",
-        "AirlineCode": "FR",
-        "completed_interviews": 8
-    },
-    {
-        "Interview_Date": "2026-10-11",
-        "Dest": "TGD",
-        "AirlineCode": "W6",
-        "completed_interviews": 18
     },
     {
         "Interview_Date": "2026-10-11",
@@ -56001,12 +55863,6 @@ let interview_statistics = `[
     {
         "Interview_Date": "2026-10-12",
         "Dest": "ARN",
-        "AirlineCode": "D8",
-        "completed_interviews": 16
-    },
-    {
-        "Interview_Date": "2026-10-12",
-        "Dest": "ARN",
         "AirlineCode": "FR",
         "completed_interviews": 4
     },
@@ -56018,93 +55874,15 @@ let interview_statistics = `[
     },
     {
         "Interview_Date": "2026-10-12",
-        "Dest": "BCN",
-        "AirlineCode": "FR",
-        "completed_interviews": 15
-    },
-    {
-        "Interview_Date": "2026-10-12",
-        "Dest": "CIA",
-        "AirlineCode": "FR",
-        "completed_interviews": 8
-    },
-    {
-        "Interview_Date": "2026-10-12",
-        "Dest": "CPH",
-        "AirlineCode": "D8",
-        "completed_interviews": 13
-    },
-    {
-        "Interview_Date": "2026-10-12",
-        "Dest": "CRL",
-        "AirlineCode": "W6",
-        "completed_interviews": 7
-    },
-    {
-        "Interview_Date": "2026-10-12",
-        "Dest": "GOT",
-        "AirlineCode": "FR",
-        "completed_interviews": 7
-    },
-    {
-        "Interview_Date": "2026-10-12",
         "Dest": "KTW",
         "AirlineCode": "FR",
         "completed_interviews": 12
     },
     {
         "Interview_Date": "2026-10-12",
-        "Dest": "MXP",
-        "AirlineCode": "W4",
-        "completed_interviews": 7
-    },
-    {
-        "Interview_Date": "2026-10-12",
-        "Dest": "NAP",
-        "AirlineCode": "W4",
-        "completed_interviews": 9
-    },
-    {
-        "Interview_Date": "2026-10-12",
-        "Dest": "NUE",
-        "AirlineCode": "FR",
-        "completed_interviews": 18
-    },
-    {
-        "Interview_Date": "2026-10-12",
         "Dest": "RMI",
         "AirlineCode": "FR",
         "completed_interviews": 21
-    },
-    {
-        "Interview_Date": "2026-10-12",
-        "Dest": "STR",
-        "AirlineCode": "W6",
-        "completed_interviews": 2
-    },
-    {
-        "Interview_Date": "2026-10-12",
-        "Dest": "VCE",
-        "AirlineCode": "FR",
-        "completed_interviews": 16
-    },
-    {
-        "Interview_Date": "2026-10-13",
-        "Dest": "ALC",
-        "AirlineCode": "FR",
-        "completed_interviews": 7
-    },
-    {
-        "Interview_Date": "2026-10-13",
-        "Dest": "BCN",
-        "AirlineCode": "W6",
-        "completed_interviews": 8
-    },
-    {
-        "Interview_Date": "2026-10-13",
-        "Dest": "CPH",
-        "AirlineCode": "D8",
-        "completed_interviews": 6
     },
     {
         "Interview_Date": "2026-10-13",
@@ -56114,45 +55892,15 @@ let interview_statistics = `[
     },
     {
         "Interview_Date": "2026-10-13",
-        "Dest": "OSL",
-        "AirlineCode": "DY",
-        "completed_interviews": 14
-    },
-    {
-        "Interview_Date": "2026-10-13",
         "Dest": "SUF",
         "AirlineCode": "W6",
         "completed_interviews": 20
-    },
-    {
-        "Interview_Date": "2026-10-13",
-        "Dest": "TFS",
-        "AirlineCode": "FR",
-        "completed_interviews": 12
-    },
-    {
-        "Interview_Date": "2026-10-14",
-        "Dest": "ARN",
-        "AirlineCode": "D8",
-        "completed_interviews": 11
-    },
-    {
-        "Interview_Date": "2026-10-14",
-        "Dest": "HAM",
-        "AirlineCode": "EW",
-        "completed_interviews": 8
     },
     {
         "Interview_Date": "2026-10-14",
         "Dest": "ICN",
         "AirlineCode": "OZ",
         "completed_interviews": 21
-    },
-    {
-        "Interview_Date": "2026-10-14",
-        "Dest": "PRG",
-        "AirlineCode": "FR",
-        "completed_interviews": 7
     },
     {
         "Interview_Date": "2026-10-14",
@@ -60185,6 +59933,12 @@ let interview_statistics = `[
         "Dest": "RMF",
         "AirlineCode": "W6",
         "completed_interviews": 19
+    },
+    {
+        "Interview_Date": "2026-12-08",
+        "Dest": "ZRH",
+        "AirlineCode": "LX",
+        "completed_interviews": 6
     }
 ]    
 
