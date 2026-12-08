@@ -3,7 +3,7 @@ let interview_statistics  = `[
         "InterviewDate": "2026-10-24",
         "quota_id": "7-Eleven (T4)\u2666TERMINAL 4\u2666Airside\u2666#02-240\u2666CS",
         "Number of interviews": 1,
-        "download_time": "08-12-2026 19:47:58"
+        "download_time": "08-12-2026 20:58:36"
     },
     {
         "InterviewDate": "2026-10-24",
@@ -4997,6 +4997,26 @@ let interview_statistics  = `[
     },
     {
         "InterviewDate": "2026-12-08",
+        "quota_id": "Bacha Coffee (T3 DTN)\u2666TERMINAL 3\u2666Airside\u2666#02-52\u2666CCD",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-08",
+        "quota_id": "Charles & Keith\u2666TERMINAL 3\u2666Airside\u2666#02-53\u2666MP",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-08",
+        "quota_id": "Encik Tan\u2666TERMINAL 3\u2666Airside\u2666#02-K6\u2666FBA",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-08",
+        "quota_id": "Encik Tan\u2666TERMINAL 4\u2666Airside\u2666#02-35\u2666FBA",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-08",
         "quota_id": "FILA\u2666TERMINAL 4\u2666Airside\u2666#02-53/54\u2666MP",
         "Number of interviews": 1
     },
@@ -5038,6 +5058,11 @@ let interview_statistics  = `[
     {
         "InterviewDate": "2026-12-08",
         "quota_id": "The Singlapa Room\u2666TERMINAL 1\u2666Airside\u2666#02-K43\u2666SV",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-08",
+        "quota_id": "WH Smith - Premises J (Air)\u2666TERMINAL 4\u2666Airside\u2666#02-59\u2666OW",
         "Number of interviews": 1
     },
     {
