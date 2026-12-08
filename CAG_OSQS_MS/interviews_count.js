@@ -3,7 +3,7 @@ let interview_statistics  = `[
         "InterviewDate": "2026-10-24",
         "quota_id": "7-Eleven (T4)\u2666TERMINAL 4\u2666Airside\u2666#02-240\u2666CS",
         "Number of interviews": 1,
-        "download_time": "08-12-2026 20:58:36"
+        "download_time": "08-12-2026 22:00:45"
     },
     {
         "InterviewDate": "2026-10-24",
@@ -5027,6 +5027,21 @@ let interview_statistics  = `[
     },
     {
         "InterviewDate": "2026-12-08",
+        "quota_id": "Gourmet Sarawak\u2666TERMINAL 3\u2666Airside\u2666#02-K5\u2666FBA",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-08",
+        "quota_id": "Heavenly Wang\u2666TERMINAL 3\u2666Airside\u2666#02-K1\u2666FBA",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-08",
+        "quota_id": "IPPUDO EXPRESS\u2666TERMINAL 3\u2666Airside\u2666#02-K3\u2666FBA",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-08",
         "quota_id": "KASHKA\u2666TERMINAL 4\u2666Airside\u2666#02-44\u2666MP",
         "Number of interviews": 1
     },
@@ -5037,7 +5052,17 @@ let interview_statistics  = `[
     },
     {
         "InterviewDate": "2026-12-08",
+        "quota_id": "Old Chang Kee\u2666TERMINAL 3\u2666Airside\u2666#02-K2\u2666FBA",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-08",
         "quota_id": "Perfumes & Cosmetics (T3 DTN)\u2666TERMINAL 3\u2666Airside\u2666#02-58\u2666PC",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-08",
+        "quota_id": "Royal Cathay\u2666TERMINAL 1\u2666Airside\u2666#02-K19B\u2666CCD",
         "Number of interviews": 1
     },
     {
@@ -5053,6 +5078,11 @@ let interview_statistics  = `[
     {
         "InterviewDate": "2026-12-08",
         "quota_id": "Swarovski\u2666TERMINAL 3\u2666Airside\u2666#02-56\u2666MP",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-08",
+        "quota_id": "The Coffee Bean & Tea Leaf\u2666TERMINAL 3\u2666Airside\u2666#02-K4\u2666FBA",
         "Number of interviews": 1
     },
     {
