@@ -3,7 +3,7 @@ let interview_statistics  = `[
         "InterviewDate": "2026-10-24",
         "quota_id": "7-Eleven (T4)\u2666TERMINAL 4\u2666Airside\u2666#02-240\u2666CS",
         "Number of interviews": 1,
-        "download_time": "09-12-2026 15:07:58"
+        "download_time": "09-12-2026 16:11:00"
     },
     {
         "InterviewDate": "2026-10-24",
@@ -5107,12 +5107,37 @@ let interview_statistics  = `[
     },
     {
         "InterviewDate": "2026-12-09",
+        "quota_id": "Burger King\u2666TERMINAL 1\u2666Airside\u2666#03-02\u2666FBA",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-09",
         "quota_id": "Heavenly Wang\u2666TERMINAL 1\u2666Airside\u2666#02-K09\u2666FBA",
         "Number of interviews": 1
     },
     {
         "InterviewDate": "2026-12-09",
         "quota_id": "Hudsons\u2666TERMINAL 1\u2666Airside\u2666#02-K10\u2666FBA",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-09",
+        "quota_id": "Ippudo Express\u2666TERMINAL 1\u2666Airside\u2666#02-K08\u2666FBA",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-09",
+        "quota_id": "Luckin Coffee\u2666TERMINAL 1\u2666Airside\u2666#02-59\u2666FBA",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-09",
+        "quota_id": "Plaza Premium Lounge\u2666TERMINAL 1\u2666Airside\u2666#03-03\u2666HL",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-09",
+        "quota_id": "Tip Top Curry Puff\u2666TERMINAL 1\u2666Airside\u2666#02-K11N\u2666FBA",
         "Number of interviews": 1
     }
 ]    
