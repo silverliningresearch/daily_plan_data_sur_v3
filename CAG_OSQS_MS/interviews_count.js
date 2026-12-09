@@ -3,7 +3,7 @@ let interview_statistics  = `[
         "InterviewDate": "2026-10-24",
         "quota_id": "7-Eleven (T4)\u2666TERMINAL 4\u2666Airside\u2666#02-240\u2666CS",
         "Number of interviews": 1,
-        "download_time": "09-12-2026 16:11:00"
+        "download_time": "09-12-2026 17:13:48"
     },
     {
         "InterviewDate": "2026-10-24",
@@ -5107,7 +5107,27 @@ let interview_statistics  = `[
     },
     {
         "InterviewDate": "2026-12-09",
+        "quota_id": "A Noodle Story\u2666TERMINAL 1\u2666Airside\u2666#02-K19\u2666FBA",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-09",
         "quota_id": "Burger King\u2666TERMINAL 1\u2666Airside\u2666#03-02\u2666FBA",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-09",
+        "quota_id": "Changi Transit Hotel\u2666TERMINAL 1\u2666Airside\u2666#03-139/140\u2666HL",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-09",
+        "quota_id": "Crave\u2666TERMINAL 1\u2666Airside\u2666#02-K19A\u2666FBA",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-09",
+        "quota_id": "Harry's Bar\u2666TERMINAL 1\u2666Airside\u2666#02-65\u2666FBA",
         "Number of interviews": 1
     },
     {
@@ -5133,6 +5153,11 @@ let interview_statistics  = `[
     {
         "InterviewDate": "2026-12-09",
         "quota_id": "Plaza Premium Lounge\u2666TERMINAL 1\u2666Airside\u2666#03-03\u2666HL",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-09",
+        "quota_id": "The Coffee Bean & Tea Leaf\u2666TERMINAL 1\u2666Airside\u2666#02-66\u2666FBA",
         "Number of interviews": 1
     },
     {
