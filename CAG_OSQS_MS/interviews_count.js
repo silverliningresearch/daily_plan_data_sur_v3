@@ -3,7 +3,7 @@ let interview_statistics  = `[
         "InterviewDate": "2026-10-24",
         "quota_id": "7-Eleven (T4)\u2666TERMINAL 4\u2666Airside\u2666#02-240\u2666CS",
         "Number of interviews": 1,
-        "download_time": "09-12-2026 20:25:24"
+        "download_time": "09-12-2026 21:28:16"
     },
     {
         "InterviewDate": "2026-10-24",
@@ -5192,6 +5192,16 @@ let interview_statistics  = `[
     },
     {
         "InterviewDate": "2026-12-09",
+        "quota_id": "L\u00e4derach\u2666TERMINAL 3\u2666Airside\u266602-K13R\u2666CCD",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-09",
+        "quota_id": "Mr. Bucket Chocolaterie\u2666TERMINAL 3\u2666Airside\u266602-K8\u2666CCD",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-09",
         "quota_id": "Natureland Premium\u2666TERMINAL 2\u2666Airside\u2666#03-168\u2666OS",
         "Number of interviews": 1
     },
@@ -5213,6 +5223,16 @@ let interview_statistics  = `[
     {
         "InterviewDate": "2026-12-09",
         "quota_id": "TWG Tea (T3 DTN)\u2666TERMINAL 3\u2666Airside\u2666#02-K12\u2666CCD",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-09",
+        "quota_id": "TWG Tea Company (T3 DTS)\u2666TERMINAL 3\u2666Airside\u2666#02-26\u2666CCD",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-09",
+        "quota_id": "The Cocoa Trees (Premises C1) (T3 DTS)\u2666TERMINAL 3\u2666Airside\u2666#02-27\u2666CCD",
         "Number of interviews": 1
     },
     {
