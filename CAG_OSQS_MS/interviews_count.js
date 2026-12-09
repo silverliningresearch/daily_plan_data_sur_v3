@@ -3,7 +3,7 @@ let interview_statistics  = `[
         "InterviewDate": "2026-10-24",
         "quota_id": "7-Eleven (T4)\u2666TERMINAL 4\u2666Airside\u2666#02-240\u2666CS",
         "Number of interviews": 1,
-        "download_time": "09-12-2026 18:16:04"
+        "download_time": "09-12-2026 19:20:24"
     },
     {
         "InterviewDate": "2026-10-24",
@@ -5112,6 +5112,11 @@ let interview_statistics  = `[
     },
     {
         "InterviewDate": "2026-12-09",
+        "quota_id": "Ambassador Transit Lounge\u2666TERMINAL 2\u2666Airside\u2666#036-123&123-A\u2666HL",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-09",
         "quota_id": "Burger King\u2666TERMINAL 1\u2666Airside\u2666#03-02\u2666FBA",
         "Number of interviews": 1
     },
@@ -5122,7 +5127,17 @@ let interview_statistics  = `[
     },
     {
         "InterviewDate": "2026-12-09",
+        "quota_id": "Changi Transit Hotel\u2666TERMINAL 2\u2666Airside\u2666#03-175/176/177\u2666HL",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-09",
         "quota_id": "Crave\u2666TERMINAL 1\u2666Airside\u2666#02-K19A\u2666FBA",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-09",
+        "quota_id": "Guardian (Premises A) (T3 DTN)\u2666TERMINAL 3\u2666Airside\u2666#02-66\u2666PH",
         "Number of interviews": 1
     },
     {
@@ -5138,6 +5153,11 @@ let interview_statistics  = `[
     {
         "InterviewDate": "2026-12-09",
         "quota_id": "Hudsons\u2666TERMINAL 1\u2666Airside\u2666#02-K10\u2666FBA",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-09",
+        "quota_id": "IRVINS (DTS)\u2666TERMINAL 3\u2666Airside\u2666#02-K11\u2666CCD",
         "Number of interviews": 1
     },
     {
@@ -5167,7 +5187,17 @@ let interview_statistics  = `[
     },
     {
         "InterviewDate": "2026-12-09",
+        "quota_id": "Prosegur T2 Arr Mtg Hall Central\u2666TERMINAL 2\u2666Airside\u2666#01-181\u2666MC",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-09",
         "quota_id": "Smarte Carte Premises D (T2 Airside)\u2666TERMINAL 2\u2666Airside\u2666#02-242\u2666BS",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-09",
+        "quota_id": "TWG Tea (T3 DTN)\u2666TERMINAL 3\u2666Airside\u2666#02-K12\u2666CCD",
         "Number of interviews": 1
     },
     {
@@ -5182,7 +5212,17 @@ let interview_statistics  = `[
     },
     {
         "InterviewDate": "2026-12-09",
+        "quota_id": "Travelex T2 Arrival Baggage Claim Hall South\u2666TERMINAL 2\u2666Airside\u2666#01-178\u2666MC",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-09",
         "quota_id": "Travelex T2 DT North (Satellite)\u2666TERMINAL 2\u2666Airside\u2666#02-150A\u2666MC",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-09",
+        "quota_id": "Travelex T2 DT South\u2666TERMINAL 2\u2666Airside\u2666#02-209A\u2666MC",
         "Number of interviews": 1
     }
 ]    
