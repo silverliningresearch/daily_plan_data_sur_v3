@@ -4,7 +4,7 @@ let interview_statistics = `[
         "Dest": "TPE",
         "AirlineCode": "SQ",
         "completed_interviews": 1,
-        "download_time": "10-12-2026 23:23:00"
+        "download_time": "11-12-2026 00:32:13"
     },
     {
         "Interview_Date": "2025-01-01",
@@ -65674,7 +65674,7 @@ let interview_statistics = `[
         "Interview_Date": "2026-12-10",
         "Dest": "CGK",
         "AirlineCode": "8B",
-        "completed_interviews": 1
+        "completed_interviews": 2
     },
     {
         "Interview_Date": "2026-12-10",
@@ -65726,6 +65726,12 @@ let interview_statistics = `[
     },
     {
         "Interview_Date": "2026-12-10",
+        "Dest": "INC",
+        "AirlineCode": "AQ",
+        "completed_interviews": 2
+    },
+    {
+        "Interview_Date": "2026-12-10",
         "Dest": "KCH",
         "AirlineCode": "MY",
         "completed_interviews": 2
@@ -65740,7 +65746,7 @@ let interview_statistics = `[
         "Interview_Date": "2026-12-10",
         "Dest": "KUL",
         "AirlineCode": "AK",
-        "completed_interviews": 9
+        "completed_interviews": 10
     },
     {
         "Interview_Date": "2026-12-10",
@@ -65758,13 +65764,19 @@ let interview_statistics = `[
         "Interview_Date": "2026-12-10",
         "Dest": "MUC",
         "AirlineCode": "SQ",
-        "completed_interviews": 5
+        "completed_interviews": 7
     },
     {
         "Interview_Date": "2026-12-10",
         "Dest": "NKG",
         "AirlineCode": "MF",
         "completed_interviews": 3
+    },
+    {
+        "Interview_Date": "2026-12-10",
+        "Dest": "PEK",
+        "AirlineCode": "SQ",
+        "completed_interviews": 4
     },
     {
         "Interview_Date": "2026-12-10",
@@ -65813,6 +65825,24 @@ let interview_statistics = `[
         "Dest": "VGA",
         "AirlineCode": "6E",
         "completed_interviews": 2
+    },
+    {
+        "Interview_Date": "2026-12-11",
+        "Dest": "INC",
+        "AirlineCode": "AQ",
+        "completed_interviews": 2
+    },
+    {
+        "Interview_Date": "2026-12-11",
+        "Dest": "MNL",
+        "AirlineCode": "5J",
+        "completed_interviews": 1
+    },
+    {
+        "Interview_Date": "2026-12-11",
+        "Dest": "PEK",
+        "AirlineCode": "SQ",
+        "completed_interviews": 3
     }
 ]    
 
