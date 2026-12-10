@@ -3,7 +3,7 @@ let interview_statistics  = `[
         "InterviewDate": "2026-10-24",
         "quota_id": "7-Eleven (T4)\u2666TERMINAL 4\u2666Airside\u2666#02-240\u2666CS",
         "Number of interviews": 1,
-        "download_time": "10-12-2026 19:09:31"
+        "download_time": "10-12-2026 20:12:32"
     },
     {
         "InterviewDate": "2026-10-24",
@@ -5287,6 +5287,11 @@ let interview_statistics  = `[
     },
     {
         "InterviewDate": "2026-12-10",
+        "quota_id": "Cookhouse\u2666TERMINAL 2\u2666Airside\u2666#03-179/180\u2666FBA",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-10",
         "quota_id": "Curry Times\u2666TERMINAL 4\u2666Airside\u2666#02-81/82\u2666FBA",
         "Number of interviews": 1
     },
@@ -5332,7 +5337,17 @@ let interview_statistics  = `[
     },
     {
         "InterviewDate": "2026-12-10",
+        "quota_id": "LT T3 Duplex\u2666TERMINAL 3\u2666Airside\u2666#02-37/39E & #03-07/08\u2666LT",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-10",
         "quota_id": "Louis Vuitton\u2666TERMINAL 1\u2666Airside\u2666#02-50\u2666LX",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-10",
+        "quota_id": "Louis Vuitton\u2666TERMINAL 3\u2666Airside\u2666#02-36A(F) & 03-07A(F)\u2666LX",
         "Number of interviews": 1
     },
     {
@@ -5358,6 +5373,11 @@ let interview_statistics  = `[
     {
         "InterviewDate": "2026-12-10",
         "quota_id": "Pazzion\u2666TERMINAL 1\u2666Airside\u2666#02-51\u2666MP",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-10",
+        "quota_id": "Perfumes & Cosmetics (T3 DTC)\u2666TERMINAL 3\u2666Airside\u2666#02-35E & 03-06B (Central)\u2666PC",
         "Number of interviews": 1
     },
     {
