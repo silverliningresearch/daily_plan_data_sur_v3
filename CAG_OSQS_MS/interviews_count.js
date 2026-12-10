@@ -3,7 +3,7 @@ let interview_statistics  = `[
         "InterviewDate": "2026-10-24",
         "quota_id": "7-Eleven (T4)\u2666TERMINAL 4\u2666Airside\u2666#02-240\u2666CS",
         "Number of interviews": 1,
-        "download_time": "10-12-2026 21:15:40"
+        "download_time": "10-12-2026 22:18:50"
     },
     {
         "InterviewDate": "2026-10-24",
@@ -5277,6 +5277,11 @@ let interview_statistics  = `[
     },
     {
         "InterviewDate": "2026-12-10",
+        "quota_id": "Beyond The Vines\u2666TERMINAL 3\u2666Airside\u2666#02-50\u2666MP",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-10",
         "quota_id": "Burberry\u2666TERMINAL 3\u2666Airside\u2666#02-20\u2666LX",
         "Number of interviews": 1
     },
@@ -5317,6 +5322,11 @@ let interview_statistics  = `[
     },
     {
         "InterviewDate": "2026-12-10",
+        "quota_id": "Goldheart\u2666TERMINAL 3\u2666Airside\u2666#02-47\u2666JW",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-10",
         "quota_id": "Guardian (Premises A) (T2 DTN)\u2666TERMINAL 2\u2666Airside\u2666#02-155\u2666PH",
         "Number of interviews": 1
     },
@@ -5338,6 +5348,11 @@ let interview_statistics  = `[
     {
         "InterviewDate": "2026-12-10",
         "quota_id": "International Food Hall\u2666TERMINAL 4\u2666Airside\u2666#02-228N\u2666FBA",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-10",
+        "quota_id": "LACOSTE\u2666TERMINAL 3\u2666Airside\u2666#02-48\u2666MP",
         "Number of interviews": 1
     },
     {
@@ -5478,6 +5493,11 @@ let interview_statistics  = `[
     {
         "InterviewDate": "2026-12-10",
         "quota_id": "Yutopia\u2666TERMINAL 3\u2666Airside\u2666#02-57\u2666CT",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-10",
+        "quota_id": "lululemon\u2666TERMINAL 3\u2666Airside\u2666#02-49\u2666MP",
         "Number of interviews": 1
     }
 ]    
