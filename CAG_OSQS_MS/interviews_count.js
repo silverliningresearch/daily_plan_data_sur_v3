@@ -3,7 +3,7 @@ let interview_statistics  = `[
         "InterviewDate": "2026-10-24",
         "quota_id": "7-Eleven (T4)\u2666TERMINAL 4\u2666Airside\u2666#02-240\u2666CS",
         "Number of interviews": 1,
-        "download_time": "10-12-2026 12:35:04"
+        "download_time": "10-12-2026 13:41:56"
     },
     {
         "InterviewDate": "2026-10-24",
@@ -5267,7 +5267,37 @@ let interview_statistics  = `[
     },
     {
         "InterviewDate": "2026-12-10",
+        "quota_id": "Asian Artistry\u2666TERMINAL 2\u2666Airside\u2666#02-153\u2666JW",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-10",
+        "quota_id": "Bee Cheng Hiang (T2 DTN)\u2666TERMINAL 2\u2666Airside\u2666#02-156 (#026-095-01)\u2666CCD",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-10",
+        "quota_id": "Encik Tan\u2666TERMINAL 4\u2666Airside\u2666#02-35\u2666FBA",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-10",
+        "quota_id": "Guardian (Premises A) (T2 DTN)\u2666TERMINAL 2\u2666Airside\u2666#02-155\u2666PH",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-10",
+        "quota_id": "Heavenly Wang\u2666TERMINAL 4\u2666Airside\u2666#02-80\u2666FBA",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-10",
         "quota_id": "LT T2 Duplex\u2666TERMINAL 2\u2666Airside\u2666#02-167 & #03-189\u2666LT",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-10",
+        "quota_id": "Luvenus\u2666TERMINAL 2\u2666Airside\u2666#02-154\u2666JW",
         "Number of interviews": 1
     },
     {
@@ -5278,6 +5308,21 @@ let interview_statistics  = `[
     {
         "InterviewDate": "2026-12-10",
         "quota_id": "Samsung Experience Store\u2666TERMINAL 2\u2666Airside\u2666#02-168\u2666EL",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-10",
+        "quota_id": "Texas Chicken\u2666TERMINAL 4\u2666Airside\u2666#02-86\u2666FBA",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-10",
+        "quota_id": "The Cocoa Trees (T2 DTN, beside Lotte Duplex)\u2666TERMINAL 2\u2666Airside\u2666#02-166\u2666CCD",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-10",
+        "quota_id": "The Coffee Bean and Tea Leaf\u2666TERMINAL 4\u2666Airside\u2666#02-36N\u2666FBA",
         "Number of interviews": 1
     }
 ]    
