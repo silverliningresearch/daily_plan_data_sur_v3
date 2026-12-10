@@ -3,7 +3,7 @@ let interview_statistics  = `[
         "InterviewDate": "2026-10-24",
         "quota_id": "7-Eleven (T4)\u2666TERMINAL 4\u2666Airside\u2666#02-240\u2666CS",
         "Number of interviews": 1,
-        "download_time": "10-12-2026 16:51:06"
+        "download_time": "10-12-2026 17:58:56"
     },
     {
         "InterviewDate": "2026-10-24",
@@ -5277,6 +5277,11 @@ let interview_statistics  = `[
     },
     {
         "InterviewDate": "2026-12-10",
+        "quota_id": "Burberry\u2666TERMINAL 3\u2666Airside\u2666#02-20\u2666LX",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-10",
         "quota_id": "Christian Dior\u2666TERMINAL 1\u2666Airside\u2666#02-44 & #03-44-MZ\u2666LX",
         "Number of interviews": 1
     },
@@ -5322,6 +5327,11 @@ let interview_statistics  = `[
     },
     {
         "InterviewDate": "2026-12-10",
+        "quota_id": "Metapod\u2666TERMINAL 1\u2666Airside\u2666#02-62\u2666EL",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-10",
         "quota_id": "Old Seng Choong\u2666TERMINAL 2\u2666Airside\u2666#02-175/176\u2666CCD",
         "Number of interviews": 1
     },
@@ -5333,6 +5343,11 @@ let interview_statistics  = `[
     {
         "InterviewDate": "2026-12-10",
         "quota_id": "Prosegur T4 DT South\u2666TERMINAL 4\u2666Airside\u2666#02-38\u2666MC",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-10",
+        "quota_id": "Ray-Ban\u2666TERMINAL 1\u2666Airside\u2666#02-61\u2666MP",
         "Number of interviews": 1
     },
     {
@@ -5368,6 +5383,11 @@ let interview_statistics  = `[
     {
         "InterviewDate": "2026-12-10",
         "quota_id": "Tory Burch\u2666TERMINAL 1\u2666Airside\u2666#02-57\u2666LX",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-10",
+        "quota_id": "Yutopia\u2666TERMINAL 3\u2666Airside\u2666#02-57\u2666CT",
         "Number of interviews": 1
     }
 ]    
