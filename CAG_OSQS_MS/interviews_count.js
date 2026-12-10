@@ -3,7 +3,7 @@ let interview_statistics  = `[
         "InterviewDate": "2026-10-24",
         "quota_id": "7-Eleven (T4)\u2666TERMINAL 4\u2666Airside\u2666#02-240\u2666CS",
         "Number of interviews": 1,
-        "download_time": "10-12-2026 17:58:56"
+        "download_time": "10-12-2026 19:09:31"
     },
     {
         "InterviewDate": "2026-10-24",
@@ -5297,12 +5297,27 @@ let interview_statistics  = `[
     },
     {
         "InterviewDate": "2026-12-10",
+        "quota_id": "Gassan Watches\u2666TERMINAL 1\u2666Airside\u2666#02-54\u2666LX",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-10",
         "quota_id": "Guardian (Premises A) (T2 DTN)\u2666TERMINAL 2\u2666Airside\u2666#02-155\u2666PH",
         "Number of interviews": 1
     },
     {
         "InterviewDate": "2026-12-10",
         "quota_id": "Heavenly Wang\u2666TERMINAL 4\u2666Airside\u2666#02-80\u2666FBA",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-10",
+        "quota_id": "Hermes\u2666TERMINAL 1\u2666Airside\u2666#02-55/56\u2666LX",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-10",
+        "quota_id": "Hugo Boss\u2666TERMINAL 3\u2666Airside\u2666#02-23\u2666LX",
         "Number of interviews": 1
     },
     {
@@ -5337,6 +5352,16 @@ let interview_statistics  = `[
     },
     {
         "InterviewDate": "2026-12-10",
+        "quota_id": "Omega\u2666TERMINAL 1\u2666Airside\u2666#02-60\u2666LX",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-10",
+        "quota_id": "Pazzion\u2666TERMINAL 1\u2666Airside\u2666#02-51\u2666MP",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-10",
         "quota_id": "Prosegur T4 DT North\u2666TERMINAL 4\u2666Airside\u2666#02-65\u2666MC",
         "Number of interviews": 1
     },
@@ -5347,12 +5372,32 @@ let interview_statistics  = `[
     },
     {
         "InterviewDate": "2026-12-10",
+        "quota_id": "Qeelin\u2666TERMINAL 3\u2666Airside\u2666#02-22\u2666LX",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-10",
         "quota_id": "Ray-Ban\u2666TERMINAL 1\u2666Airside\u2666#02-61\u2666MP",
         "Number of interviews": 1
     },
     {
         "InterviewDate": "2026-12-10",
+        "quota_id": "Royal Cathay\u2666TERMINAL 1\u2666Airside\u2666#02-K19B\u2666CCD",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-10",
         "quota_id": "Samsung Experience Store\u2666TERMINAL 2\u2666Airside\u2666#02-168\u2666EL",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-10",
+        "quota_id": "Sprint-Cass (T3 DTS)\u2666TERMINAL 3\u2666Airside\u2666#02-30\u2666EL",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-10",
+        "quota_id": "Sunglass Hut\u2666TERMINAL 3\u2666Airside\u2666#02-21\u2666MP",
         "Number of interviews": 1
     },
     {
