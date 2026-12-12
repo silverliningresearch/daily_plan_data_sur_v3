@@ -3,7 +3,7 @@ let interview_statistics = `[
         "InterviewDate": "2024-01-02",
         "quota_id": "BCN-FR",
         "Number of interviews": 3,
-        "download_time": "12-12-2026 09:20:01"
+        "download_time": "12-12-2026 10:22:10"
     },
     {
         "InterviewDate": "2024-01-02",
@@ -18014,6 +18014,11 @@ let interview_statistics = `[
         "InterviewDate": "2026-12-11",
         "quota_id": "MAD-W6",
         "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-12",
+        "quota_id": "AYT-XQ",
+        "Number of interviews": 2
     },
     {
         "InterviewDate": "2026-12-12",
