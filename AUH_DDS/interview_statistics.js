@@ -5,7 +5,7 @@ let interview_statistics = `[
         "Survey": 1,
         "Location": 8888888,
         "Number of interviews": 3,
-        "download_time": "14-12-2026 17:31:05"
+        "download_time": "14-12-2026 18:39:58"
     },
     {
         "InterviewDate": "2024-04-13",
@@ -55711,7 +55711,7 @@ let interview_statistics = `[
         "quota_id": "7-7",
         "Survey": 7,
         "Location": 8888888,
-        "Number of interviews": 4
+        "Number of interviews": 5
     }
 ]    
 
