@@ -8,7 +8,7 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "GateArea": "T2 Main E4",
         "Gate": "G40",
-        "download_time": "15-12-2026 01:18:44"
+        "download_time": "15-12-2026 02:26:45"
     },
     {
         "aodbUniqueId": "20261215800682",
@@ -921,6 +921,16 @@ let MUC_Gate_Info_arr = `[
         "Gate": "G08"
     },
     {
+        "aodbUniqueId": "20261215800966",
+        "Date": "15-12-2026",
+        "Flight": "LH 1655",
+        "Dest": "OTP",
+        "AirlineCode": "LH",
+        "terminalIdentifier": "2",
+        "GateArea": "T2 Main E4",
+        "Gate": "G16"
+    },
+    {
         "aodbUniqueId": "20261215801268",
         "Date": "15-12-2026",
         "Flight": "LH 2067",
@@ -1727,8 +1737,8 @@ let MUC_Gate_Info_arr = `[
         "Dest": "CPH",
         "AirlineCode": "SK",
         "terminalIdentifier": "1",
-        "GateArea": "T1D",
-        "Gate": "D06"
+        "GateArea": "T1C",
+        "Gate": "C01"
     },
     {
         "aodbUniqueId": "20261215801321",
@@ -1747,8 +1757,8 @@ let MUC_Gate_Info_arr = `[
         "Dest": "CLJ",
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
-        "GateArea": "T2 Main E4",
-        "Gate": "G40"
+        "GateArea": "T2 Sat E4",
+        "Gate": "K27"
     },
     {
         "aodbUniqueId": "20261215800891",
