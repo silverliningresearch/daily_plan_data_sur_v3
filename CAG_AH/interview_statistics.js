@@ -4,7 +4,7 @@ let interview_statistics = `[
         "Dest": "TPE",
         "AirlineCode": "SQ",
         "completed_interviews": 1,
-        "download_time": "15-12-2026 22:15:13"
+        "download_time": "15-12-2026 23:24:02"
     },
     {
         "Interview_Date": "2025-01-01",
@@ -66410,6 +66410,12 @@ let interview_statistics = `[
     },
     {
         "Interview_Date": "2026-12-15",
+        "Dest": "FRA",
+        "AirlineCode": "LH",
+        "completed_interviews": 7
+    },
+    {
+        "Interview_Date": "2026-12-15",
         "Dest": "HND",
         "AirlineCode": "NH",
         "completed_interviews": 3
@@ -66418,7 +66424,7 @@ let interview_statistics = `[
         "Interview_Date": "2026-12-15",
         "Dest": "HND",
         "AirlineCode": "SQ",
-        "completed_interviews": 5
+        "completed_interviews": 7
     },
     {
         "Interview_Date": "2026-12-15",
@@ -66430,6 +66436,12 @@ let interview_statistics = `[
         "Interview_Date": "2026-12-15",
         "Dest": "NTL",
         "AirlineCode": "JQ",
+        "completed_interviews": 3
+    },
+    {
+        "Interview_Date": "2026-12-15",
+        "Dest": "PUS",
+        "AirlineCode": "SQ",
         "completed_interviews": 3
     },
     {
