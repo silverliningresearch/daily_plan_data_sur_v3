@@ -8,7 +8,7 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "GateArea": "T2 Main E4",
         "Gate": "G04",
-        "download_time": "16-12-2026 22:32:05"
+        "download_time": "16-12-2026 23:35:24"
     },
     {
         "aodbUniqueId": "20261216803353",
@@ -1771,6 +1771,16 @@ let MUC_Gate_Info_arr = `[
         "Gate": "G30"
     },
     {
+        "aodbUniqueId": "20261216803397",
+        "Date": "16-12-2026",
+        "Flight": "VL 2483",
+        "Dest": "LHR",
+        "AirlineCode": "VL",
+        "terminalIdentifier": "2",
+        "GateArea": "T2 Main E5",
+        "Gate": "H34"
+    },
+    {
         "aodbUniqueId": "20261216803134",
         "Date": "16-12-2026",
         "Flight": "EJU2975",
@@ -1789,16 +1799,6 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "GateArea": "T2 Main E4",
         "Gate": "G40"
-    },
-    {
-        "aodbUniqueId": "20261216803397",
-        "Date": "16-12-2026",
-        "Flight": "VL 2483",
-        "Dest": "LHR",
-        "AirlineCode": "VL",
-        "terminalIdentifier": "2",
-        "GateArea": "T2 Main E5",
-        "Gate": "H34"
     },
     {
         "aodbUniqueId": "20261216803279",
