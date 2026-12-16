@@ -5,7 +5,7 @@ let location_percent = `[
         "Location": "T1-A/E04",
         "Exit_belt": "Baggage belts",
         "Percentage": 78,
-        "download_time": "16-12-2026 10:37:55"
+        "download_time": "16-12-2026 11:41:08"
     },
     {
         "Year": "2026",
@@ -753,14 +753,14 @@ let location_percent = `[
         "Year": "2026",
         "Month": "08",
         "Location": "T1-B",
-        "Exit_belt": "Landside",
+        "Exit_belt": "Exit",
         "Percentage": 25
     },
     {
         "Year": "2026",
         "Month": "08",
         "Location": "T1-B",
-        "Exit_belt": "Exit",
+        "Exit_belt": "Landside",
         "Percentage": 25
     },
     {
@@ -1068,14 +1068,14 @@ let location_percent = `[
         "Year": "2026",
         "Month": "10",
         "Location": "T1-E",
-        "Exit_belt": "Landside",
+        "Exit_belt": "Exit",
         "Percentage": 21
     },
     {
         "Year": "2026",
         "Month": "10",
         "Location": "T1-E",
-        "Exit_belt": "Exit",
+        "Exit_belt": "Landside",
         "Percentage": 21
     },
     {
@@ -1180,14 +1180,14 @@ let location_percent = `[
         "Year": "2026",
         "Month": "11",
         "Location": "T1-D",
-        "Exit_belt": "Exit",
+        "Exit_belt": "Landside",
         "Percentage": 24
     },
     {
         "Year": "2026",
         "Month": "11",
         "Location": "T1-D",
-        "Exit_belt": "Landside",
+        "Exit_belt": "Exit",
         "Percentage": 24
     },
     {
@@ -1314,7 +1314,14 @@ let location_percent = `[
         "Month": "12",
         "Location": "T2",
         "Exit_belt": "Baggage belts",
-        "Percentage": 53
+        "Percentage": 52
+    },
+    {
+        "Year": "2026",
+        "Month": "12",
+        "Location": "T2",
+        "Exit_belt": "Landside",
+        "Percentage": 24
     },
     {
         "Year": "2026",
@@ -1322,13 +1329,6 @@ let location_percent = `[
         "Location": "T2",
         "Exit_belt": "Exit",
         "Percentage": 24
-    },
-    {
-        "Year": "2026",
-        "Month": "12",
-        "Location": "T2",
-        "Exit_belt": "Landside",
-        "Percentage": 23
     },
     {
         "Year": "2026",
@@ -1565,14 +1565,14 @@ let location_percent = `[
         "Year": "2026",
         "Month": "12",
         "Location": "Total",
-        "Exit_belt": "Exit",
-        "Percentage": 24
+        "Exit_belt": "Landside",
+        "Percentage": 25
     },
     {
         "Year": "2026",
         "Month": "12",
         "Location": "Total",
-        "Exit_belt": "Landside",
+        "Exit_belt": "Exit",
         "Percentage": 24
     }
 ]    
