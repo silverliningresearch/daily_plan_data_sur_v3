@@ -8,7 +8,7 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "1",
         "GateArea": "T1D",
         "Gate": "D11",
-        "download_time": "17-12-2026 16:00:41"
+        "download_time": "17-12-2026 17:05:42"
     },
     {
         "aodbUniqueId": "20261217806405",
@@ -1148,7 +1148,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
         "GateArea": "T2 Main E4",
-        "Gate": "G18"
+        "Gate": "G20"
     },
     {
         "aodbUniqueId": "20261217805920",
@@ -1398,7 +1398,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
         "GateArea": "T2 Main E4",
-        "Gate": "G20"
+        "Gate": "G18"
     },
     {
         "aodbUniqueId": "20261217806014",
@@ -1861,6 +1861,16 @@ let MUC_Gate_Info_arr = `[
         "Gate": "K20"
     },
     {
+        "aodbUniqueId": "20261217806350",
+        "Date": "17-12-2026",
+        "Flight": "VY 1164",
+        "Dest": "BCN",
+        "AirlineCode": "VY",
+        "terminalIdentifier": "1",
+        "GateArea": "T1D",
+        "Gate": "D15"
+    },
+    {
         "aodbUniqueId": "20261217805934",
         "Date": "17-12-2026",
         "Flight": "EW 9084",
@@ -1879,16 +1889,6 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "GateArea": "T2 Sat E4",
         "Gate": "K16"
-    },
-    {
-        "aodbUniqueId": "20261217806350",
-        "Date": "17-12-2026",
-        "Flight": "VY 1164",
-        "Dest": "BCN",
-        "AirlineCode": "VY",
-        "terminalIdentifier": "1",
-        "GateArea": "T1D",
-        "Gate": "D15"
     },
     {
         "aodbUniqueId": "20261217806542",
