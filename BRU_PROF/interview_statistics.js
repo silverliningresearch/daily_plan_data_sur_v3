@@ -3,7 +3,7 @@ let interview_statistics = `[
         "InterviewDate": "2023-04-01",
         "quota_id": "HU492-PEK",
         "Number of interviews": 7,
-        "download_time": "17-12-2026 18:07:38"
+        "download_time": "17-12-2026 19:11:07"
     },
     {
         "InterviewDate": "2023-04-01",
@@ -209892,6 +209892,11 @@ let interview_statistics = `[
     },
     {
         "InterviewDate": "2026-12-17",
+        "quota_id": "3O132-NDR",
+        "Number of interviews": 6
+    },
+    {
+        "InterviewDate": "2026-12-17",
         "quota_id": "AT673-TNG",
         "Number of interviews": 6
     },
@@ -209899,6 +209904,11 @@ let interview_statistics = `[
         "InterviewDate": "2026-12-17",
         "quota_id": "AT845-CMN",
         "Number of interviews": 3
+    },
+    {
+        "InterviewDate": "2026-12-17",
+        "quota_id": "AY1546-HEL",
+        "Number of interviews": 6
     },
     {
         "InterviewDate": "2026-12-17",
@@ -209918,6 +209928,11 @@ let interview_statistics = `[
     {
         "InterviewDate": "2026-12-17",
         "quota_id": "CX294-HKG",
+        "Number of interviews": 5
+    },
+    {
+        "InterviewDate": "2026-12-17",
+        "quota_id": "EY056-AUH",
         "Number of interviews": 5
     },
     {
@@ -209942,6 +209957,11 @@ let interview_statistics = `[
     },
     {
         "InterviewDate": "2026-12-17",
+        "quota_id": "SK1590-ARN",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-17",
         "quota_id": "SK1594-CPH",
         "Number of interviews": 6
     },
@@ -209949,6 +209969,11 @@ let interview_statistics = `[
         "InterviewDate": "2026-12-17",
         "quota_id": "SN251-LFW",
         "Number of interviews": 5
+    },
+    {
+        "InterviewDate": "2026-12-17",
+        "quota_id": "SN2651-MUC",
+        "Number of interviews": 2
     },
     {
         "InterviewDate": "2026-12-17",
@@ -210039,6 +210064,11 @@ let interview_statistics = `[
         "InterviewDate": "2026-12-17",
         "quota_id": "TP647-LIS",
         "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-17",
+        "quota_id": "UX1174-MAD",
+        "Number of interviews": 2
     },
     {
         "InterviewDate": "2026-12-17",
