@@ -1,5 +1,16 @@
 let MUC_Gate_Info_arr = `[
     {
+        "aodbUniqueId": "20261222820154",
+        "Date": "22-12-2026",
+        "Flight": "LH 2173",
+        "Dest": "BLQ",
+        "AirlineCode": "LH",
+        "terminalIdentifier": "2",
+        "GateArea": "T2 Sat E4",
+        "Gate": "K06",
+        "download_time": "22-12-2026 18:49:31"
+    },
+    {
         "aodbUniqueId": "20261222819629",
         "Date": "22-12-2026",
         "Flight": "LH 1949",
@@ -7,8 +18,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
         "GateArea": "T2 Sat E4",
-        "Gate": "K05",
-        "download_time": "22-12-2026 17:42:33"
+        "Gate": "K05"
     },
     {
         "aodbUniqueId": "20261222819833",
@@ -19,16 +29,6 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "GateArea": "T2 Main E4",
         "Gate": "G16"
-    },
-    {
-        "aodbUniqueId": "20261222820154",
-        "Date": "22-12-2026",
-        "Flight": "LH 2173",
-        "Dest": "BLQ",
-        "AirlineCode": "LH",
-        "terminalIdentifier": "2",
-        "GateArea": "T2 Sat E4",
-        "Gate": "K06"
     },
     {
         "aodbUniqueId": "20261222819630",
@@ -601,6 +601,16 @@ let MUC_Gate_Info_arr = `[
         "Gate": "L01"
     },
     {
+        "aodbUniqueId": "20261222820000",
+        "Date": "22-12-2026",
+        "Flight": "OS 189",
+        "Dest": "VIE",
+        "AirlineCode": "OS",
+        "terminalIdentifier": "2",
+        "GateArea": "T2 Sat E4",
+        "Gate": "K23"
+    },
+    {
         "aodbUniqueId": "20261222819738",
         "Date": "22-12-2026",
         "Flight": "LH 2373",
@@ -619,16 +629,6 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "GateArea": "T2 Main E4",
         "Gate": "G40"
-    },
-    {
-        "aodbUniqueId": "20261222820000",
-        "Date": "22-12-2026",
-        "Flight": "OS 189",
-        "Dest": "VIE",
-        "AirlineCode": "OS",
-        "terminalIdentifier": "2",
-        "GateArea": "T2 Sat E4",
-        "Gate": "K15"
     },
     {
         "aodbUniqueId": "20261222819811",
@@ -739,6 +739,16 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "GateArea": "T2 Sat E4",
         "Gate": "K13"
+    },
+    {
+        "aodbUniqueId": "20261222820213",
+        "Date": "22-12-2026",
+        "Flight": "VL 2023",
+        "Dest": "DUS",
+        "AirlineCode": "VL",
+        "terminalIdentifier": "2",
+        "GateArea": "T2 Sat E4",
+        "Gate": "K15"
     },
     {
         "aodbUniqueId": "20261222820057",
@@ -898,7 +908,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
         "GateArea": "T2 Main E4",
-        "Gate": "G34"
+        "Gate": "G26"
     },
     {
         "aodbUniqueId": "20261222819763",
@@ -1088,7 +1098,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
         "GateArea": "T2 Main E4",
-        "Gate": "G26"
+        "Gate": "G34"
     },
     {
         "aodbUniqueId": "20261222819643",
@@ -1667,8 +1677,8 @@ let MUC_Gate_Info_arr = `[
         "Dest": "MAD",
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
-        "GateArea": "T2 Sat E4",
-        "Gate": "K01"
+        "GateArea": "T2 Main E4",
+        "Gate": "G18"
     },
     {
         "aodbUniqueId": "20261222820123",
@@ -1677,8 +1687,8 @@ let MUC_Gate_Info_arr = `[
         "Dest": "GVA",
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
-        "GateArea": "T2 Main E4",
-        "Gate": "G18"
+        "GateArea": "T2 Sat E4",
+        "Gate": "K01"
     },
     {
         "aodbUniqueId": "20261222819926",
@@ -2209,6 +2219,16 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "GateArea": "T2 Sat E4",
         "Gate": "K24"
+    },
+    {
+        "aodbUniqueId": "20261222819877",
+        "Date": "22-12-2026",
+        "Flight": "LH 2113",
+        "Dest": "BRE",
+        "AirlineCode": "LH",
+        "terminalIdentifier": "2",
+        "GateArea": "T2 Sat E4",
+        "Gate": "K11"
     },
     {
         "aodbUniqueId": "20261222819950",
