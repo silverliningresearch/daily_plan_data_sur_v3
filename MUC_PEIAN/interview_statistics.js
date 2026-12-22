@@ -4,7 +4,7 @@ let interview_statistics_arr = `[
         "Dest": "ATH",
         "AirlineCode": "A3",
         "completed_interviews": 2,
-        "download_time": "22-12-2026 21:01:27"
+        "download_time": "22-12-2026 22:05:56"
     },
     {
         "Interview_Date": "2026-01-05",
@@ -13256,15 +13256,57 @@ let interview_statistics_arr = `[
     },
     {
         "Interview_Date": "2026-12-22",
+        "Dest": "ARN",
+        "AirlineCode": "LH",
+        "completed_interviews": 6
+    },
+    {
+        "Interview_Date": "2026-12-22",
+        "Dest": "BHX",
+        "AirlineCode": "LH",
+        "completed_interviews": 1
+    },
+    {
+        "Interview_Date": "2026-12-22",
         "Dest": "BKK",
         "AirlineCode": "LH",
         "completed_interviews": 3
     },
     {
         "Interview_Date": "2026-12-22",
+        "Dest": "CPH",
+        "AirlineCode": "LH",
+        "completed_interviews": 1
+    },
+    {
+        "Interview_Date": "2026-12-22",
         "Dest": "DEL",
         "AirlineCode": "LH",
         "completed_interviews": 3
+    },
+    {
+        "Interview_Date": "2026-12-22",
+        "Dest": "OSL",
+        "AirlineCode": "LH",
+        "completed_interviews": 1
+    },
+    {
+        "Interview_Date": "2026-12-22",
+        "Dest": "OTP",
+        "AirlineCode": "LH",
+        "completed_interviews": 1
+    },
+    {
+        "Interview_Date": "2026-12-22",
+        "Dest": "TLV",
+        "AirlineCode": "LH",
+        "completed_interviews": 1
+    },
+    {
+        "Interview_Date": "2026-12-22",
+        "Dest": "VLC",
+        "AirlineCode": "LH",
+        "completed_interviews": 1
     },
     {
         "Interview_Date": "2026-12-22",
