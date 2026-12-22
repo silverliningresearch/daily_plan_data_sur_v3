@@ -4,7 +4,7 @@ let interview_statistics = `[
         "Dest": "LHR",
         "AirlineCode": "BA",
         "completed_interviews": 19,
-        "download_time": "22-12-2026 11:07:01"
+        "download_time": "22-12-2026 12:16:46"
     },
     {
         "Interview_Date": "2023-01-21",
@@ -61162,13 +61162,19 @@ let interview_statistics = `[
         "Interview_Date": "2026-12-22",
         "Dest": "BFS",
         "AirlineCode": "EZY3026",
-        "completed_interviews": 12
+        "completed_interviews": 13
     },
     {
         "Interview_Date": "2026-12-22",
         "Dest": "BGY",
         "AirlineCode": "FR",
-        "completed_interviews": 25
+        "completed_interviews": 43
+    },
+    {
+        "Interview_Date": "2026-12-22",
+        "Dest": "CDG",
+        "AirlineCode": "AF",
+        "completed_interviews": 5
     },
     {
         "Interview_Date": "2026-12-22",
@@ -61186,7 +61192,13 @@ let interview_statistics = `[
         "Interview_Date": "2026-12-22",
         "Dest": "HEL",
         "AirlineCode": "AY",
-        "completed_interviews": 2
+        "completed_interviews": 3
+    },
+    {
+        "Interview_Date": "2026-12-22",
+        "Dest": "LHR",
+        "AirlineCode": "BA",
+        "completed_interviews": 3
     },
     {
         "Interview_Date": "2026-12-22",
@@ -61205,6 +61217,12 @@ let interview_statistics = `[
         "Dest": "TLS",
         "AirlineCode": "FR",
         "completed_interviews": 5
+    },
+    {
+        "Interview_Date": "2026-12-22",
+        "Dest": "WAW",
+        "AirlineCode": "LO",
+        "completed_interviews": 2
     }
 ]    
 
