@@ -8,7 +8,7 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "GateArea": "T2 Main E4",
         "Gate": "G26",
-        "download_time": "24-12-2026 19:00:33"
+        "download_time": "24-12-2026 20:11:32"
     },
     {
         "aodbUniqueId": "20261224825112",
@@ -298,7 +298,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
         "GateArea": "T2 Main E5",
-        "Gate": "H38"
+        "Gate": "H24"
     },
     {
         "aodbUniqueId": "20261224824774",
@@ -1331,16 +1331,6 @@ let MUC_Gate_Info_arr = `[
         "Gate": "K15"
     },
     {
-        "aodbUniqueId": "20261224825180",
-        "Date": "24-12-2026",
-        "Flight": "VL 1705",
-        "Dest": "SOF",
-        "AirlineCode": "VL",
-        "terminalIdentifier": "2",
-        "GateArea": "T2 Main E4",
-        "Gate": "G04"
-    },
-    {
         "aodbUniqueId": "20261224825183",
         "Date": "24-12-2026",
         "Flight": "TP 552",
@@ -1429,16 +1419,6 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "GateArea": "T2 Sat E4",
         "Gate": "K16"
-    },
-    {
-        "aodbUniqueId": "20261224825063",
-        "Date": "24-12-2026",
-        "Flight": "LH 2309",
-        "Dest": "AMS",
-        "AirlineCode": "LH",
-        "terminalIdentifier": "2",
-        "GateArea": "T2 Sat E4",
-        "Gate": "K09"
     },
     {
         "aodbUniqueId": "20261224825064",
@@ -1591,6 +1571,16 @@ let MUC_Gate_Info_arr = `[
         "Gate": "D11"
     },
     {
+        "aodbUniqueId": "20261224825234",
+        "Date": "24-12-2026",
+        "Flight": "VL 1653",
+        "Dest": "OTP",
+        "AirlineCode": "VL",
+        "terminalIdentifier": "2",
+        "GateArea": "T2 Main E4",
+        "Gate": "G28"
+    },
+    {
         "aodbUniqueId": "20261224825236",
         "Date": "24-12-2026",
         "Flight": "LH 1857",
@@ -1739,6 +1729,16 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "1",
         "GateArea": "T1D",
         "Gate": "D16"
+    },
+    {
+        "aodbUniqueId": "20261224825180",
+        "Date": "24-12-2026",
+        "Flight": "VL 1705",
+        "Dest": "SOF",
+        "AirlineCode": "VL",
+        "terminalIdentifier": "2",
+        "GateArea": "T2 Main E4",
+        "Gate": "G04"
     },
     {
         "aodbUniqueId": "20261224825087",
