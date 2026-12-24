@@ -8,7 +8,7 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "GateArea": "T2 Sat E5",
         "Gate": "L26",
-        "download_time": "24-12-2026 04:38:02"
+        "download_time": "24-12-2026 05:49:31"
     },
     {
         "aodbUniqueId": "20261224825114",
@@ -281,16 +281,6 @@ let MUC_Gate_Info_arr = `[
         "Gate": "D11"
     },
     {
-        "aodbUniqueId": "20261224825085",
-        "Date": "24-12-2026",
-        "Flight": "SN 2641",
-        "Dest": "BRU",
-        "AirlineCode": "SN",
-        "terminalIdentifier": "2",
-        "GateArea": "T2 Main E4",
-        "Gate": "G16"
-    },
-    {
         "aodbUniqueId": "20261224825151",
         "Date": "24-12-2026",
         "Flight": "EZY8637",
@@ -299,6 +289,16 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "1",
         "GateArea": "T1A",
         "Gate": "A42"
+    },
+    {
+        "aodbUniqueId": "20261224825085",
+        "Date": "24-12-2026",
+        "Flight": "SN 2641",
+        "Dest": "BRU",
+        "AirlineCode": "SN",
+        "terminalIdentifier": "2",
+        "GateArea": "T2 Main E4",
+        "Gate": "G16"
     },
     {
         "aodbUniqueId": "20261224825132",
@@ -421,16 +421,6 @@ let MUC_Gate_Info_arr = `[
         "Gate": "K16"
     },
     {
-        "aodbUniqueId": "20261224825278",
-        "Date": "24-12-2026",
-        "Flight": "LH 411",
-        "Dest": "JFK",
-        "AirlineCode": "LH",
-        "terminalIdentifier": "2",
-        "GateArea": "T2 Sat E5",
-        "Gate": "L25"
-    },
-    {
         "aodbUniqueId": "20261224824987",
         "Date": "24-12-2026",
         "Flight": "EW 7170",
@@ -438,7 +428,17 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "EW",
         "terminalIdentifier": "2",
         "GateArea": "T2 Main E4",
-        "Gate": "G10"
+        "Gate": "G34"
+    },
+    {
+        "aodbUniqueId": "20261224824759",
+        "Date": "24-12-2026",
+        "Flight": "LH 1831",
+        "Dest": "BIO",
+        "AirlineCode": "LH",
+        "terminalIdentifier": "2",
+        "GateArea": "T2 Sat E4",
+        "Gate": "K06"
     },
     {
         "aodbUniqueId": "20261224825164",
@@ -628,7 +628,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
         "GateArea": "T2 Sat E4",
-        "Gate": "K19"
+        "Gate": "K07"
     },
     {
         "aodbUniqueId": "20261224824946",
@@ -731,6 +731,16 @@ let MUC_Gate_Info_arr = `[
         "Gate": "G24"
     },
     {
+        "aodbUniqueId": "20261224824956",
+        "Date": "24-12-2026",
+        "Flight": "LH 1627",
+        "Dest": "KRK",
+        "AirlineCode": "LH",
+        "terminalIdentifier": "2",
+        "GateArea": "T2 Sat E4",
+        "Gate": "K25"
+    },
+    {
         "aodbUniqueId": "20261224824799",
         "Date": "24-12-2026",
         "Flight": "LH 1869",
@@ -738,7 +748,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
         "GateArea": "T2 Sat E4",
-        "Gate": "K13"
+        "Gate": "K18"
     },
     {
         "aodbUniqueId": "20261224824962",
@@ -787,8 +797,8 @@ let MUC_Gate_Info_arr = `[
         "Dest": "SOF",
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
-        "GateArea": "T2 Main E4",
-        "Gate": "G34"
+        "GateArea": "T2 Sat E4",
+        "Gate": "K06"
     },
     {
         "aodbUniqueId": "20261224825240",
@@ -858,7 +868,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
         "GateArea": "T2 Main E4",
-        "Gate": "G30"
+        "Gate": "G34"
     },
     {
         "aodbUniqueId": "20261224825274",
@@ -1018,7 +1028,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "EZ",
         "terminalIdentifier": "1",
         "GateArea": "T1A",
-        "Gate": "A45"
+        "Gate": "A40"
     },
     {
         "aodbUniqueId": "20261224824970",
@@ -1358,7 +1368,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "VL",
         "terminalIdentifier": "2",
         "GateArea": "T2 Sat E4",
-        "Gate": "K07"
+        "Gate": "K09"
     },
     {
         "aodbUniqueId": "20261224824928",
