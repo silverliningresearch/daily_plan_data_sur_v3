@@ -8,7 +8,7 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "GateArea": "T2 Main E5",
         "Gate": "H14",
-        "download_time": "24-12-2026 03:31:25"
+        "download_time": "24-12-2026 03:38:34"
     },
     {
         "aodbUniqueId": "20261224825000",
