@@ -3,7 +3,7 @@ let interview_statistics = `[
         "InterviewDate": "2024-10-08",
         "quota_id": "SV-CAI",
         "Number of interviews": 3,
-        "download_time": "23-12-2026 20:10:18"
+        "download_time": "24-12-2026 05:32:22"
     },
     {
         "InterviewDate": "2024-10-08",
@@ -54657,7 +54657,47 @@ let interview_statistics = `[
     },
     {
         "InterviewDate": "2026-12-23",
+        "quota_id": "SV-AJF",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-23",
+        "quota_id": "XY-ALP",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-23",
+        "quota_id": "RJ-AMM",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-23",
         "quota_id": "SV-BCN",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-23",
+        "quota_id": "ME-BEY",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-23",
+        "quota_id": "XY-DAM",
+        "Number of interviews": 2
+    },
+    {
+        "InterviewDate": "2026-12-23",
+        "quota_id": "SV-DXB",
+        "Number of interviews": 2
+    },
+    {
+        "InterviewDate": "2026-12-23",
+        "quota_id": "F3-ELQ",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-23",
+        "quota_id": "SV-ELQ",
         "Number of interviews": 1
     },
     {
@@ -54667,8 +54707,43 @@ let interview_statistics = `[
     },
     {
         "InterviewDate": "2026-12-23",
+        "quota_id": "KU-KWI",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-23",
         "quota_id": "SV-RUH",
-        "Number of interviews": 2
+        "Number of interviews": 3
+    },
+    {
+        "InterviewDate": "2026-12-23",
+        "quota_id": "XY-RUH",
+        "Number of interviews": 3
+    },
+    {
+        "InterviewDate": "2026-12-23",
+        "quota_id": "F3-TUU",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-24",
+        "quota_id": "SV-BHH",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-24",
+        "quota_id": "SV-DXB",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-24",
+        "quota_id": "SV-RUH",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-24",
+        "quota_id": "XY-RUH",
+        "Number of interviews": 1
     }
 ]    
 
