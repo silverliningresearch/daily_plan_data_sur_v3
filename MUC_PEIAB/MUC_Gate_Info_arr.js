@@ -8,7 +8,7 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "GateArea": "T2 Sat E4",
         "Gate": "K16",
-        "download_time": "25-12-2026 18:52:34"
+        "download_time": "25-12-2026 19:55:36"
     },
     {
         "aodbUniqueId": "20261225827129",
@@ -378,7 +378,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
         "GateArea": "T2 Sat E4",
-        "Gate": "K18"
+        "Gate": "K21"
     },
     {
         "aodbUniqueId": "20261225827115",
@@ -818,7 +818,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
         "GateArea": "T2 Main E4",
-        "Gate": "G26"
+        "Gate": "G20"
     },
     {
         "aodbUniqueId": "20261225827301",
@@ -1041,6 +1041,16 @@ let MUC_Gate_Info_arr = `[
         "Gate": "G18"
     },
     {
+        "aodbUniqueId": "20261225827369",
+        "Date": "25-12-2026",
+        "Flight": "LH 1907",
+        "Dest": "CTA",
+        "AirlineCode": "LH",
+        "terminalIdentifier": "2",
+        "GateArea": "T2 Sat E4",
+        "Gate": "K13"
+    },
+    {
         "aodbUniqueId": "20261225827247",
         "Date": "25-12-2026",
         "Flight": "LH 1623",
@@ -1148,7 +1158,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
         "GateArea": "T2 Main E4",
-        "Gate": "G20"
+        "Gate": "G26"
     },
     {
         "aodbUniqueId": "20261225827346",
@@ -1251,16 +1261,6 @@ let MUC_Gate_Info_arr = `[
         "Gate": "H28"
     },
     {
-        "aodbUniqueId": "20261225826986",
-        "Date": "25-12-2026",
-        "Flight": "VL 2095",
-        "Dest": "HAJ",
-        "AirlineCode": "VL",
-        "terminalIdentifier": "2",
-        "GateArea": "T2 Sat E4",
-        "Gate": "K04"
-    },
-    {
         "aodbUniqueId": "20261225827137",
         "Date": "25-12-2026",
         "Flight": "VL 2505",
@@ -1269,6 +1269,16 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "GateArea": "T2 Main E5",
         "Gate": "H18"
+    },
+    {
+        "aodbUniqueId": "20261225826986",
+        "Date": "25-12-2026",
+        "Flight": "VL 2095",
+        "Dest": "HAJ",
+        "AirlineCode": "VL",
+        "terminalIdentifier": "2",
+        "GateArea": "T2 Sat E4",
+        "Gate": "K04"
     },
     {
         "aodbUniqueId": "20261225826975",
@@ -1539,6 +1549,16 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "GateArea": "T2 Sat E4",
         "Gate": "K10"
+    },
+    {
+        "aodbUniqueId": "20261225827143",
+        "Date": "25-12-2026",
+        "Flight": "LH 1961",
+        "Dest": "BER",
+        "AirlineCode": "LH",
+        "terminalIdentifier": "2",
+        "GateArea": "T2 Main E4",
+        "Gate": "G14"
     },
     {
         "aodbUniqueId": "20261225827100",
