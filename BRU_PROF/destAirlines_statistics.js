@@ -3,7 +3,7 @@ let destAirlines_statistics  = `[
         "InterviewDate": "2023-04-01",
         "quota_id": "EWR-UA",
         "Number of interviews": 2,
-        "download_time": "25-12-2026 09:14:43"
+        "download_time": "25-12-2026 10:17:40"
     },
     {
         "InterviewDate": "2023-04-01",
