@@ -8,7 +8,7 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "GateArea": "T2 Sat E4",
         "Gate": "K16",
-        "download_time": "25-12-2026 08:08:19"
+        "download_time": "25-12-2026 09:16:07"
     },
     {
         "aodbUniqueId": "20261225827129",
@@ -1139,6 +1139,16 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "1",
         "GateArea": "T1A",
         "Gate": "A48"
+    },
+    {
+        "aodbUniqueId": "20261225827149",
+        "Date": "25-12-2026",
+        "Flight": "LH 477",
+        "Dest": "YVR",
+        "AirlineCode": "LH",
+        "terminalIdentifier": "2",
+        "GateArea": "T2 Main E5",
+        "Gate": "H02"
     },
     {
         "aodbUniqueId": "20261225827297",

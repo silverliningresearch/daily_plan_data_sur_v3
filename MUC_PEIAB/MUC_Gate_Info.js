@@ -8,7 +8,7 @@ let MUC_Gate_Info = `[
         "terminalIdentifier": "2",
         "GateArea": "T2 Sat E4",
         "Gate": "K21",
-        "download_time": "25-12-2026 08:08:19"
+        "download_time": "25-12-2026 09:16:07"
     },
     {
         "aodbUniqueId": "20261225826992",
@@ -961,20 +961,20 @@ let MUC_Gate_Info = `[
         "Gate": "G24"
     },
     {
-        "aodbUniqueId": "20261225827049",
+        "aodbUniqueId": "20261225827308",
         "Date": "25-12-2026",
-        "Flight": "LH 428",
-        "Dest": "CLT",
+        "Flight": "LH 410",
+        "Dest": "JFK",
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
         "GateArea": "T2 Main E5",
         "Gate": "H03"
     },
     {
-        "aodbUniqueId": "20261225827308",
+        "aodbUniqueId": "20261225827049",
         "Date": "25-12-2026",
-        "Flight": "LH 410",
-        "Dest": "JFK",
+        "Flight": "LH 428",
+        "Dest": "CLT",
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
         "GateArea": "T2 Main E5",
@@ -1741,16 +1741,6 @@ let MUC_Gate_Info = `[
         "Gate": "A40"
     },
     {
-        "aodbUniqueId": "20261225827219",
-        "Date": "25-12-2026",
-        "Flight": "EN 1926",
-        "Dest": "VCE",
-        "AirlineCode": "EN",
-        "terminalIdentifier": "2",
-        "GateArea": "T2 Main E4",
-        "Gate": "G26"
-    },
-    {
         "aodbUniqueId": "20261225827245",
         "Date": "25-12-2026",
         "Flight": "EN 2320",
@@ -1901,14 +1891,14 @@ let MUC_Gate_Info = `[
         "Gate": "K10"
     },
     {
-        "aodbUniqueId": "20261225826918",
+        "aodbUniqueId": "20261225827219",
         "Date": "25-12-2026",
-        "Flight": "LH 2454",
-        "Dest": "OSL",
-        "AirlineCode": "LH",
+        "Flight": "EN 1926",
+        "Dest": "VCE",
+        "AirlineCode": "EN",
         "terminalIdentifier": "2",
-        "GateArea": "T2 Sat E4",
-        "Gate": "K22"
+        "GateArea": "T2 Main E4",
+        "Gate": "G26"
     },
     {
         "aodbUniqueId": "20261225826939",
@@ -2229,6 +2219,16 @@ let MUC_Gate_Info = `[
         "terminalIdentifier": "2",
         "GateArea": "T2 Sat E5",
         "Gate": "L11"
+    },
+    {
+        "aodbUniqueId": "20261225826918",
+        "Date": "25-12-2026",
+        "Flight": "LH 2454",
+        "Dest": "OSL",
+        "AirlineCode": "LH",
+        "terminalIdentifier": "2",
+        "GateArea": "T2 Sat E4",
+        "Gate": "K22"
     },
     {
         "aodbUniqueId": "20261225826920",
