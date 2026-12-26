@@ -8,7 +8,7 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "GateArea": "T2 Main E4",
         "Gate": "G16",
-        "download_time": "26-12-2026 16:26:11"
+        "download_time": "26-12-2026 17:29:11"
     },
     {
         "aodbUniqueId": "20261226829440",
@@ -168,7 +168,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
         "GateArea": "T2 Main E4",
-        "Gate": "G14"
+        "Gate": "G28"
     },
     {
         "aodbUniqueId": "20261226828939",
@@ -301,16 +301,6 @@ let MUC_Gate_Info_arr = `[
         "Gate": "K05"
     },
     {
-        "aodbUniqueId": "20261226829270",
-        "Date": "26-12-2026",
-        "Flight": "TP 554",
-        "Dest": "LIS",
-        "AirlineCode": "TP",
-        "terminalIdentifier": "2",
-        "GateArea": "T2 Main E4",
-        "Gate": "G28"
-    },
-    {
         "aodbUniqueId": "20261226829226",
         "Date": "26-12-2026",
         "Flight": "A3 806",
@@ -319,6 +309,16 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "GateArea": "T2 Sat E4",
         "Gate": "K19"
+    },
+    {
+        "aodbUniqueId": "20261226829270",
+        "Date": "26-12-2026",
+        "Flight": "TP 554",
+        "Dest": "LIS",
+        "AirlineCode": "TP",
+        "terminalIdentifier": "2",
+        "GateArea": "T2 Main E4",
+        "Gate": "G28"
     },
     {
         "aodbUniqueId": "20261226828951",
@@ -998,7 +998,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
         "GateArea": "T2 Main E4",
-        "Gate": "G28"
+        "Gate": "G14"
     },
     {
         "aodbUniqueId": "20261226829469",
