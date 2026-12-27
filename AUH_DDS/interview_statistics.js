@@ -5,7 +5,7 @@ let interview_statistics = `[
         "Survey": 1,
         "Location": 8888888,
         "Number of interviews": 3,
-        "download_time": "27-12-2026 09:59:48"
+        "download_time": "27-12-2026 11:07:11"
     },
     {
         "InterviewDate": "2024-04-13",
@@ -56439,7 +56439,7 @@ let interview_statistics = `[
         "quota_id": "1-1",
         "Survey": 1,
         "Location": 8888888,
-        "Number of interviews": 7
+        "Number of interviews": 11
     },
     {
         "InterviewDate": "2026-12-27",
@@ -56454,6 +56454,20 @@ let interview_statistics = `[
         "Survey": 3,
         "Location": 1,
         "Number of interviews": 5
+    },
+    {
+        "InterviewDate": "2026-12-27",
+        "quota_id": "3-3",
+        "Survey": 3,
+        "Location": 2,
+        "Number of interviews": 10
+    },
+    {
+        "InterviewDate": "2026-12-27",
+        "quota_id": "5-5",
+        "Survey": 5,
+        "Location": 2,
+        "Number of interviews": 1
     },
     {
         "InterviewDate": "2026-12-27",
