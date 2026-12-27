@@ -4,7 +4,7 @@ let interview_statistics = `[
         "Dest": "CDG",
         "AirlineCode": "AF",
         "completed_interviews": 7,
-        "download_time": "27-12-2026 11:16:48"
+        "download_time": "27-12-2026 12:20:41"
     },
     {
         "Interview_Date": "2023-01-31",
@@ -70421,6 +70421,18 @@ let interview_statistics = `[
         "Dest": "VRN",
         "AirlineCode": "EN",
         "completed_interviews": 3
+    },
+    {
+        "Interview_Date": "2026-12-27",
+        "Dest": "AGP",
+        "AirlineCode": "4Y",
+        "completed_interviews": 3
+    },
+    {
+        "Interview_Date": "2026-12-27",
+        "Dest": "BLR",
+        "AirlineCode": "LH",
+        "completed_interviews": 4
     },
     {
         "Interview_Date": "2026-12-27",
