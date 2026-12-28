@@ -8,7 +8,7 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "GateArea": "T2 Sat E4",
         "Gate": "K12",
-        "download_time": "28-12-2026 02:03:54"
+        "download_time": "28-12-2026 04:06:00"
     },
     {
         "aodbUniqueId": "20261228834014",
@@ -548,7 +548,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "EN",
         "terminalIdentifier": "2",
         "GateArea": "T2 Sat E4",
-        "Gate": "K20"
+        "Gate": "K18"
     },
     {
         "aodbUniqueId": "20261228833990",
@@ -958,7 +958,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
         "GateArea": "T2 Sat E4",
-        "Gate": "K08"
+        "Gate": "K20"
     },
     {
         "aodbUniqueId": "20261228834256",
@@ -1071,6 +1071,16 @@ let MUC_Gate_Info_arr = `[
         "Gate": "K11"
     },
     {
+        "aodbUniqueId": "20261228834098",
+        "Date": "28-12-2026",
+        "Flight": "VL 2475",
+        "Dest": "LHR",
+        "AirlineCode": "VL",
+        "terminalIdentifier": "2",
+        "GateArea": "T2 Main E5",
+        "Gate": "H34"
+    },
+    {
         "aodbUniqueId": "20261228833849",
         "Date": "28-12-2026",
         "Flight": "SQ 368",
@@ -1089,16 +1099,6 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "GateArea": "T2 Sat E4",
         "Gate": "K14"
-    },
-    {
-        "aodbUniqueId": "20261228834098",
-        "Date": "28-12-2026",
-        "Flight": "VL 2475",
-        "Dest": "LHR",
-        "AirlineCode": "VL",
-        "terminalIdentifier": "2",
-        "GateArea": "T2 Main E5",
-        "Gate": "H34"
     },
     {
         "aodbUniqueId": "20261228834181",
@@ -2077,8 +2077,8 @@ let MUC_Gate_Info_arr = `[
         "Dest": "VCE",
         "AirlineCode": "EN",
         "terminalIdentifier": "2",
-        "GateArea": "T2 Sat E4",
-        "Gate": "K18"
+        "GateArea": "T2 Main E4",
+        "Gate": "G48"
     },
     {
         "aodbUniqueId": "20261228834267",
