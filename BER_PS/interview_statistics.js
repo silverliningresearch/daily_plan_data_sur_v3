@@ -3,7 +3,7 @@ let interview_statistics = `[
         "InterviewDate": "2024-01-03",
         "quota_id": "AMS - KLM Royal Dutch Airlines",
         "Number of interviews": 2,
-        "download_time": "30-12-2026 17:53:48"
+        "download_time": "30-12-2026 18:56:48"
     },
     {
         "InterviewDate": "2024-01-03",
@@ -33822,8 +33822,18 @@ let interview_statistics = `[
     },
     {
         "InterviewDate": "2026-12-30",
+        "quota_id": "ATH - Aegean Airlines",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-30",
         "quota_id": "AYT - Sun Express",
         "Number of interviews": 2
+    },
+    {
+        "InterviewDate": "2026-12-30",
+        "quota_id": "BSL - easyJet Europe",
+        "Number of interviews": 5
     },
     {
         "InterviewDate": "2026-12-30",
@@ -33837,8 +33847,18 @@ let interview_statistics = `[
     },
     {
         "InterviewDate": "2026-12-30",
+        "quota_id": "DUB - Aer Lingus",
+        "Number of interviews": 4
+    },
+    {
+        "InterviewDate": "2026-12-30",
         "quota_id": "LGW - easyJet Europe",
         "Number of interviews": 5
+    },
+    {
+        "InterviewDate": "2026-12-30",
+        "quota_id": "MAD - IBERIA",
+        "Number of interviews": 3
     },
     {
         "InterviewDate": "2026-12-30",
