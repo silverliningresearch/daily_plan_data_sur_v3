@@ -3,7 +3,7 @@ let destAirlines_statistics  = `[
         "InterviewDate": "2023-04-01",
         "quota_id": "EWR-UA",
         "Number of interviews": 2,
-        "download_time": "30-12-2026 14:38:27"
+        "download_time": "30-12-2026 15:42:44"
     },
     {
         "InterviewDate": "2023-04-01",
@@ -192552,6 +192552,11 @@ let destAirlines_statistics  = `[
     },
     {
         "InterviewDate": "2026-12-30",
+        "quota_id": "AGP-HV",
+        "Number of interviews": 2
+    },
+    {
+        "InterviewDate": "2026-12-30",
         "quota_id": "AMS-KL",
         "Number of interviews": 6
     },
@@ -192567,6 +192572,11 @@ let destAirlines_statistics  = `[
     },
     {
         "InterviewDate": "2026-12-30",
+        "quota_id": "BER-SN",
+        "Number of interviews": 2
+    },
+    {
+        "InterviewDate": "2026-12-30",
         "quota_id": "BEY-ME",
         "Number of interviews": 2
     },
@@ -192579,6 +192589,11 @@ let destAirlines_statistics  = `[
         "InterviewDate": "2026-12-30",
         "quota_id": "CPH-SK",
         "Number of interviews": 8
+    },
+    {
+        "InterviewDate": "2026-12-30",
+        "quota_id": "CPH-SN",
+        "Number of interviews": 3
     },
     {
         "InterviewDate": "2026-12-30",
@@ -192618,7 +192633,7 @@ let destAirlines_statistics  = `[
     {
         "InterviewDate": "2026-12-30",
         "quota_id": "OSL-SN",
-        "Number of interviews": 7
+        "Number of interviews": 8
     },
     {
         "InterviewDate": "2026-12-30",
