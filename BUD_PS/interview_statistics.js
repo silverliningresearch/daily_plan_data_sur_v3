@@ -1,21 +1,18 @@
 let interview_statistics = `[
     {
-        "Interview_Date": "2026-12-30",
-        "Dest": "FCO",
-        "AirlineCode": "W6",
+        "InterviewDate": "2026-12-30",
+        "quota_id": "FCO-W6",
         "completed_interviews": 1,
-        "download_time": "30-12-2026 08:30:32"
+        "download_time": "30-12-2026 08:43:46"
     },
     {
-        "Interview_Date": "2026-12-30",
-        "Dest": "LHR",
-        "AirlineCode": "W6",
+        "InterviewDate": "2026-12-30",
+        "quota_id": "LHR-W6",
         "completed_interviews": 1
     },
     {
-        "Interview_Date": "2026-12-30",
-        "Dest": "NUE",
-        "AirlineCode": "W6",
+        "InterviewDate": "2026-12-30",
+        "quota_id": "NUE-W6",
         "completed_interviews": 1
     }
 ]    
