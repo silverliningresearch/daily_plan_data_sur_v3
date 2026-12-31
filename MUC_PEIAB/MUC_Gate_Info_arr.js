@@ -8,7 +8,7 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "GateArea": "T2 Main E4",
         "Gate": "G16",
-        "download_time": "31-12-2026 06:31:42"
+        "download_time": "31-12-2026 07:34:27"
     },
     {
         "aodbUniqueId": "20261231841261",
@@ -631,16 +631,6 @@ let MUC_Gate_Info_arr = `[
         "Gate": "G04"
     },
     {
-        "aodbUniqueId": "20261231840991",
-        "Date": "31-12-2026",
-        "Flight": "AF 1422",
-        "Dest": "CDG",
-        "AirlineCode": "AF",
-        "terminalIdentifier": "1",
-        "GateArea": "T1D",
-        "Gate": "D15"
-    },
-    {
         "aodbUniqueId": "20261231841442",
         "Date": "31-12-2026",
         "Flight": "LH 2067",
@@ -649,6 +639,16 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "GateArea": "T2 Sat E4",
         "Gate": "K18"
+    },
+    {
+        "aodbUniqueId": "20261231840991",
+        "Date": "31-12-2026",
+        "Flight": "AF 1422",
+        "Dest": "CDG",
+        "AirlineCode": "AF",
+        "terminalIdentifier": "1",
+        "GateArea": "T1D",
+        "Gate": "D15"
     },
     {
         "aodbUniqueId": "20261231841043",
@@ -1331,6 +1331,26 @@ let MUC_Gate_Info_arr = `[
         "Gate": "A45"
     },
     {
+        "aodbUniqueId": "20261231841291",
+        "Date": "31-12-2026",
+        "Flight": "LH 2421",
+        "Dest": "ARN",
+        "AirlineCode": "LH",
+        "terminalIdentifier": "2",
+        "GateArea": "T2 Sat E4",
+        "Gate": "K07"
+    },
+    {
+        "aodbUniqueId": "20261231841312",
+        "Date": "31-12-2026",
+        "Flight": "UX 1517",
+        "Dest": "MAD",
+        "AirlineCode": "UX",
+        "terminalIdentifier": "1",
+        "GateArea": "T1D",
+        "Gate": "D03"
+    },
+    {
         "aodbUniqueId": "20261231840948",
         "Date": "31-12-2026",
         "Flight": "LH 2509",
@@ -1349,16 +1369,6 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "GateArea": "T2 Main E4",
         "Gate": "G28"
-    },
-    {
-        "aodbUniqueId": "20261231841312",
-        "Date": "31-12-2026",
-        "Flight": "UX 1517",
-        "Dest": "MAD",
-        "AirlineCode": "UX",
-        "terminalIdentifier": "1",
-        "GateArea": "T1D",
-        "Gate": "D03"
     },
     {
         "aodbUniqueId": "20261231841197",
