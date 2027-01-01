@@ -3075,7 +3075,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "67",
-  "GateStartTime": "1955"
+  "GateStartTime": "2022"
  },
  {
   "Date": "01-01-2027",
@@ -3109,7 +3109,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "50",
-  "GateStartTime": "2010"
+  "GateStartTime": "2038"
  },
  {
   "Date": "01-01-2027",
@@ -3126,7 +3126,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "34",
-  "GateStartTime": "2011"
+  "GateStartTime": "2012"
  },
  {
   "Date": "01-01-2027",
@@ -3142,8 +3142,8 @@
   "Airline": "Brussels Airlines",
   "A_D": "D",
   "GateZone": "A",
-  "GateNumber": "53",
-  "GateStartTime": "2010"
+  "GateNumber": "55",
+  "GateStartTime": "2011"
  },
  {
   "Date": "01-01-2027",
@@ -3160,7 +3160,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "49",
-  "GateStartTime": "1927"
+  "GateStartTime": "2001"
  },
  {
   "Date": "01-01-2027",
@@ -3177,7 +3177,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "54",
-  "GateStartTime": "2020"
+  "GateStartTime": "2043"
  },
  {
   "Date": "01-01-2027",
@@ -3194,7 +3194,7 @@
   "A_D": "D",
   "GateZone": "B",
   "GateNumber": "10",
-  "GateStartTime": "2036"
+  "GateStartTime": "2039"
  },
  {
   "Date": "01-01-2027",
@@ -3211,7 +3211,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "47",
-  "GateStartTime": "1945"
+  "GateStartTime": "2021"
  },
  {
   "Date": "01-01-2027",
@@ -3228,7 +3228,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "31",
-  "GateStartTime": "2205"
+  "GateStartTime": "2155"
  },
  {
   "Date": "01-01-2027",
@@ -3245,7 +3245,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "68",
-  "GateStartTime": "1950"
+  "GateStartTime": "2024"
  },
  {
   "Date": "01-01-2027",
@@ -3262,7 +3262,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "52",
-  "GateStartTime": "1920"
+  "GateStartTime": "2033"
  },
  {
   "Date": "01-01-2027",
@@ -3279,7 +3279,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "66",
-  "GateStartTime": "2020"
+  "GateStartTime": "2022"
  },
  {
   "Date": "01-01-2027",
@@ -3296,7 +3296,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "64",
-  "GateStartTime": "1954"
+  "GateStartTime": "2029"
  },
  {
   "Date": "01-01-2027",
@@ -3313,7 +3313,7 @@
   "A_D": "D",
   "GateZone": "B",
   "GateNumber": "19",
-  "GateStartTime": "2025"
+  "GateStartTime": "2026"
  },
  {
   "Date": "01-01-2027",
@@ -3330,7 +3330,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "70",
-  "GateStartTime": "2055"
+  "GateStartTime": "2053"
  },
  {
   "Date": "01-01-2027",
@@ -3347,7 +3347,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "42",
-  "GateStartTime": "2025"
+  "GateStartTime": "2024"
  },
  {
   "Date": "01-01-2027",
@@ -3364,7 +3364,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "63",
-  "GateStartTime": "2055"
+  "GateStartTime": "2122"
  },
  {
   "Date": "01-01-2027",
@@ -3381,7 +3381,7 @@
   "A_D": "D",
   "GateZone": "B",
   "GateNumber": "14",
-  "GateStartTime": "2030"
+  "GateStartTime": "2046"
  },
  {
   "Date": "01-01-2027",
@@ -3415,7 +3415,7 @@
   "A_D": "D",
   "GateZone": "B",
   "GateNumber": "5",
-  "GateStartTime": "1911"
+  "GateStartTime": "2024"
  },
  {
   "Date": "01-01-2027",
@@ -3432,7 +3432,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "45",
-  "GateStartTime": "2120"
+  "GateStartTime": "2155"
  },
  {
   "Date": "01-01-2027",
@@ -3487,7 +3487,7 @@
  },
  {
   "Date": "01-01-2027",
-  "Time": "2300",
+  "Time": "2359",
   "Dest": "AMS",
   "DestName": "Amsterdam",
   "Next": "",
@@ -3504,7 +3504,7 @@
  },
  {
   "Date": "01-01-2027",
-  "Time": "2300",
+  "Time": "2359",
   "Dest": "AMS",
   "DestName": "Amsterdam",
   "Next": "",
@@ -3551,7 +3551,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "43",
-  "GateStartTime": "0515"
+  "GateStartTime": "0415"
  },
  {
   "Date": "02-01-2027",
@@ -3636,7 +3636,7 @@
   "A_D": "D",
   "GateZone": "B",
   "GateNumber": "17",
-  "GateStartTime": "0525"
+  "GateStartTime": "0425"
  },
  {
   "Date": "02-01-2027",
@@ -3704,7 +3704,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "46",
-  "GateStartTime": "0530"
+  "GateStartTime": "0430"
  },
  {
   "Date": "02-01-2027",
@@ -3738,7 +3738,7 @@
   "A_D": "D",
   "GateZone": "B",
   "GateNumber": "9",
-  "GateStartTime": "0535"
+  "GateStartTime": "0435"
  },
  {
   "Date": "02-01-2027",
@@ -3772,7 +3772,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "62",
-  "GateStartTime": "0545"
+  "GateStartTime": "0445"
  },
  {
   "Date": "02-01-2027",
@@ -3908,7 +3908,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "54",
-  "GateStartTime": "0610"
+  "GateStartTime": "0510"
  },
  {
   "Date": "02-01-2027",
@@ -4112,7 +4112,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "34",
-  "GateStartTime": "0840"
+  "GateStartTime": "0841"
  },
  {
   "Date": "02-01-2027",
@@ -4299,7 +4299,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "51",
-  "GateStartTime": "0905"
+  "GateStartTime": "0805"
  },
  {
   "Date": "02-01-2027",
@@ -4418,7 +4418,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "56",
-  "GateStartTime": "0845"
+  "GateStartTime": "0815"
  },
  {
   "Date": "02-01-2027",
@@ -5165,7 +5165,7 @@
   "Airline": "Hainan Airlines",
   "A_D": "D",
   "GateZone": "B",
-  "GateNumber": "34",
+  "GateNumber": "14",
   "GateStartTime": "1025"
  },
  {
@@ -5199,7 +5199,7 @@
   "Airline": "Air China",
   "A_D": "D",
   "GateZone": "B",
-  "GateNumber": "14",
+  "GateNumber": "34",
   "GateStartTime": "1030"
  },
  {
@@ -5625,7 +5625,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "58",
-  "GateStartTime": "1330"
+  "GateStartTime": "1300"
  },
  {
   "Date": "02-01-2027",
