@@ -8,7 +8,7 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "GateArea": "T2 Sat E4",
         "Gate": "K01",
-        "download_time": "01-01-2027 19:12:42"
+        "download_time": "01-01-2027 20:15:28"
     },
     {
         "aodbUniqueId": "20270101843336",
@@ -281,6 +281,16 @@ let MUC_Gate_Info_arr = `[
         "Gate": "A45"
     },
     {
+        "aodbUniqueId": "20270101879483",
+        "Date": "01-01-2027",
+        "Flight": "EN 2400D",
+        "Dest": "MUC",
+        "AirlineCode": "EN",
+        "terminalIdentifier": "2",
+        "GateArea": "T2 Main E3",
+        "Gate": "G81"
+    },
+    {
         "aodbUniqueId": "20270101843506",
         "Date": "01-01-2027",
         "Flight": "LH 2113",
@@ -371,16 +381,6 @@ let MUC_Gate_Info_arr = `[
         "Gate": "G34"
     },
     {
-        "aodbUniqueId": "20270101843472",
-        "Date": "01-01-2027",
-        "Flight": "TP 552",
-        "Dest": "LIS",
-        "AirlineCode": "TP",
-        "terminalIdentifier": "2",
-        "GateArea": "T2 Main E4",
-        "Gate": "G40"
-    },
-    {
         "aodbUniqueId": "20270101843592",
         "Date": "01-01-2027",
         "Flight": "EZY2929",
@@ -389,6 +389,16 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "1",
         "GateArea": "T1A",
         "Gate": "A44"
+    },
+    {
+        "aodbUniqueId": "20270101843472",
+        "Date": "01-01-2027",
+        "Flight": "TP 552",
+        "Dest": "LIS",
+        "AirlineCode": "TP",
+        "terminalIdentifier": "2",
+        "GateArea": "T2 Main E4",
+        "Gate": "G40"
     },
     {
         "aodbUniqueId": "20270101843376",
@@ -568,7 +578,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
         "GateArea": "T2 Sat E4",
-        "Gate": "K09"
+        "Gate": "K11"
     },
     {
         "aodbUniqueId": "20270101843270",
@@ -788,7 +798,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "OU",
         "terminalIdentifier": "2",
         "GateArea": "T2 Sat E4",
-        "Gate": "K11"
+        "Gate": "K09"
     },
     {
         "aodbUniqueId": "20270101843264",
@@ -1828,7 +1838,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "VL",
         "terminalIdentifier": "2",
         "GateArea": "T2 Sat E4",
-        "Gate": "K22"
+        "Gate": "K12"
     },
     {
         "aodbUniqueId": "20270101843135",
@@ -1838,7 +1848,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
         "GateArea": "T2 Sat E4",
-        "Gate": "K12"
+        "Gate": "K10"
     },
     {
         "aodbUniqueId": "20270101843053",
