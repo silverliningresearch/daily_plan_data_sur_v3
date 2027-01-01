@@ -8,7 +8,7 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "GateArea": "T2 Sat E4",
         "Gate": "K01",
-        "download_time": "01-01-2027 15:01:02"
+        "download_time": "01-01-2027 16:03:58"
     },
     {
         "aodbUniqueId": "20270101843336",
@@ -68,7 +68,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "LO",
         "terminalIdentifier": "2",
         "GateArea": "T2 Sat E4",
-        "Gate": "K22"
+        "Gate": "K25"
     },
     {
         "aodbUniqueId": "20270101843547",
@@ -959,6 +959,16 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "GateArea": "T2 Main E4",
         "Gate": "G40"
+    },
+    {
+        "aodbUniqueId": "20270101843290",
+        "Date": "01-01-2027",
+        "Flight": "4Y 453",
+        "Dest": "PMI",
+        "AirlineCode": "4Y",
+        "terminalIdentifier": "2",
+        "GateArea": "T2 Sat E4",
+        "Gate": "K22"
     },
     {
         "aodbUniqueId": "20270101843450",
