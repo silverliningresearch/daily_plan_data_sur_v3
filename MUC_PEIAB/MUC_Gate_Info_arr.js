@@ -8,7 +8,7 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "GateArea": "T2 Sat E4",
         "Gate": "K01",
-        "download_time": "01-01-2027 23:26:43"
+        "download_time": "02-01-2027 00:30:21"
     },
     {
         "aodbUniqueId": "20270101843336",
@@ -1029,16 +1029,6 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "GateArea": "T2 Main E4",
         "Gate": "G34"
-    },
-    {
-        "aodbUniqueId": "20270101843428",
-        "Date": "01-01-2027",
-        "Flight": "BA 956",
-        "Dest": "LHR",
-        "AirlineCode": "BA",
-        "terminalIdentifier": "1",
-        "GateArea": "T1A",
-        "Gate": "A18"
     },
     {
         "aodbUniqueId": "20270101843253",
