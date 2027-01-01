@@ -8,7 +8,7 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "GateArea": "T2 Sat E4",
         "Gate": "K01",
-        "download_time": "01-01-2027 06:42:38"
+        "download_time": "01-01-2027 07:45:24"
     },
     {
         "aodbUniqueId": "20270101843336",
@@ -507,8 +507,8 @@ let MUC_Gate_Info_arr = `[
         "Dest": "ORD",
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
-        "GateArea": "T2 Sat E5",
-        "Gate": "L21"
+        "GateArea": "T2 Main E5",
+        "Gate": "H08"
     },
     {
         "aodbUniqueId": "20270101843235",
@@ -1091,16 +1091,6 @@ let MUC_Gate_Info_arr = `[
         "Gate": "G18"
     },
     {
-        "aodbUniqueId": "20270101843161",
-        "Date": "01-01-2027",
-        "Flight": "A3 502",
-        "Dest": "SKG",
-        "AirlineCode": "A3",
-        "terminalIdentifier": "2",
-        "GateArea": "T2 Sat E4",
-        "Gate": "K19"
-    },
-    {
         "aodbUniqueId": "20270101843544",
         "Date": "01-01-2027",
         "Flight": "AA 762",
@@ -1109,6 +1099,16 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "1",
         "GateArea": "T1A",
         "Gate": "A50"
+    },
+    {
+        "aodbUniqueId": "20270101843161",
+        "Date": "01-01-2027",
+        "Flight": "A3 502",
+        "Dest": "SKG",
+        "AirlineCode": "A3",
+        "terminalIdentifier": "2",
+        "GateArea": "T2 Sat E4",
+        "Gate": "K19"
     },
     {
         "aodbUniqueId": "20270101843573",
