@@ -8,7 +8,7 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "GateArea": "T2 Sat E4",
         "Gate": "K01",
-        "download_time": "01-01-2027 02:33:06"
+        "download_time": "01-01-2027 03:36:38"
     },
     {
         "aodbUniqueId": "20270101843336",
@@ -781,6 +781,16 @@ let MUC_Gate_Info_arr = `[
         "Gate": "K11"
     },
     {
+        "aodbUniqueId": "20270101843448",
+        "Date": "01-01-2027",
+        "Flight": "LH 2059",
+        "Dest": "HAM",
+        "AirlineCode": "LH",
+        "terminalIdentifier": "2",
+        "GateArea": "T2 Main E4",
+        "Gate": "G14"
+    },
+    {
         "aodbUniqueId": "20270101843313",
         "Date": "01-01-2027",
         "Flight": "KM 308",
@@ -799,16 +809,6 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "GateArea": "T2 Sat E5",
         "Gate": "L26"
-    },
-    {
-        "aodbUniqueId": "20270101843448",
-        "Date": "01-01-2027",
-        "Flight": "LH 2059",
-        "Dest": "HAM",
-        "AirlineCode": "LH",
-        "terminalIdentifier": "2",
-        "GateArea": "T2 Main E4",
-        "Gate": "G14"
     },
     {
         "aodbUniqueId": "20270101843537",
