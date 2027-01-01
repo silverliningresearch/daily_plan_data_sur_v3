@@ -8,7 +8,7 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "GateArea": "T2 Sat E4",
         "Gate": "K01",
-        "download_time": "01-01-2027 08:47:35"
+        "download_time": "01-01-2027 09:49:19"
     },
     {
         "aodbUniqueId": "20270101843336",
@@ -461,16 +461,6 @@ let MUC_Gate_Info_arr = `[
         "Gate": "G10"
     },
     {
-        "aodbUniqueId": "20270101843229",
-        "Date": "01-01-2027",
-        "Flight": "VL 2147",
-        "Dest": "STR",
-        "AirlineCode": "VL",
-        "terminalIdentifier": "2",
-        "GateArea": "T2 Main E4",
-        "Gate": "G40"
-    },
-    {
         "aodbUniqueId": "20270101843214",
         "Date": "01-01-2027",
         "Flight": "LH 2139",
@@ -479,6 +469,16 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "GateArea": "T2 Main E4",
         "Gate": "G16"
+    },
+    {
+        "aodbUniqueId": "20270101843229",
+        "Date": "01-01-2027",
+        "Flight": "VL 2147",
+        "Dest": "STR",
+        "AirlineCode": "VL",
+        "terminalIdentifier": "2",
+        "GateArea": "T2 Main E4",
+        "Gate": "G40"
     },
     {
         "aodbUniqueId": "20270101843185",
@@ -1371,16 +1371,6 @@ let MUC_Gate_Info_arr = `[
         "Gate": "D06"
     },
     {
-        "aodbUniqueId": "20270101843353",
-        "Date": "01-01-2027",
-        "Flight": "VY 1164",
-        "Dest": "BCN",
-        "AirlineCode": "VY",
-        "terminalIdentifier": "1",
-        "GateArea": "T1D",
-        "Gate": "D11"
-    },
-    {
         "aodbUniqueId": "20270101843511",
         "Date": "01-01-2027",
         "Flight": "TP 556",
@@ -1389,6 +1379,16 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "GateArea": "T2 Main E4",
         "Gate": "G30"
+    },
+    {
+        "aodbUniqueId": "20270101843353",
+        "Date": "01-01-2027",
+        "Flight": "VY 1164",
+        "Dest": "BCN",
+        "AirlineCode": "VY",
+        "terminalIdentifier": "1",
+        "GateArea": "T1D",
+        "Gate": "D11"
     },
     {
         "aodbUniqueId": "20270101843407",
