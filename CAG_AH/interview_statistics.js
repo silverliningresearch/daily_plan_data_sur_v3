@@ -4,7 +4,7 @@ let interview_statistics = `[
         "Dest": "TPE",
         "AirlineCode": "SQ",
         "completed_interviews": 1,
-        "download_time": "02-01-2027 13:55:12"
+        "download_time": "02-01-2027 14:57:53"
     },
     {
         "Interview_Date": "2025-01-01",
@@ -67154,9 +67154,21 @@ let interview_statistics = `[
     },
     {
         "Interview_Date": "2027-01-02",
+        "Dest": "DMK",
+        "AirlineCode": "FD",
+        "completed_interviews": 8
+    },
+    {
+        "Interview_Date": "2027-01-02",
         "Dest": "DPS",
         "AirlineCode": "8B",
         "completed_interviews": 7
+    },
+    {
+        "Interview_Date": "2027-01-02",
+        "Dest": "KCH",
+        "AirlineCode": "AK",
+        "completed_interviews": 6
     },
     {
         "Interview_Date": "2027-01-02",
