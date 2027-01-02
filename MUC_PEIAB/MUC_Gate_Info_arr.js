@@ -8,7 +8,7 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "GateArea": "T2 Main E5",
         "Gate": "H08",
-        "download_time": "02-01-2027 13:10:43"
+        "download_time": "02-01-2027 14:12:40"
     },
     {
         "aodbUniqueId": "20270102845390",
@@ -251,6 +251,16 @@ let MUC_Gate_Info_arr = `[
         "Gate": "H44"
     },
     {
+        "aodbUniqueId": "20270102845286",
+        "Date": "02-01-2027",
+        "Flight": "4Y 441",
+        "Dest": "IBZ",
+        "AirlineCode": "4Y",
+        "terminalIdentifier": "2",
+        "GateArea": "T2 Main E4",
+        "Gate": "G10"
+    },
+    {
         "aodbUniqueId": "20270102845265",
         "Date": "02-01-2027",
         "Flight": "LH 467",
@@ -267,8 +277,8 @@ let MUC_Gate_Info_arr = `[
         "Dest": "BRE",
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
-        "GateArea": "T2 Main E4",
-        "Gate": "G24"
+        "GateArea": "T2 Sat E4",
+        "Gate": "K03"
     },
     {
         "aodbUniqueId": "20270102845190",
@@ -289,6 +299,16 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "GateArea": "T2 Main E4",
         "Gate": "G30"
+    },
+    {
+        "aodbUniqueId": "20270102845594",
+        "Date": "02-01-2027",
+        "Flight": "LH 2017",
+        "Dest": "DUS",
+        "AirlineCode": "LH",
+        "terminalIdentifier": "2",
+        "GateArea": "T2 Main E4",
+        "Gate": "G48"
     },
     {
         "aodbUniqueId": "20270102845566",
@@ -531,16 +551,6 @@ let MUC_Gate_Info_arr = `[
         "Gate": "K09"
     },
     {
-        "aodbUniqueId": "20270102845199",
-        "Date": "02-01-2027",
-        "Flight": "LH 415",
-        "Dest": "IAD",
-        "AirlineCode": "LH",
-        "terminalIdentifier": "2",
-        "GateArea": "T2 Main E5",
-        "Gate": "H44"
-    },
-    {
         "aodbUniqueId": "20270102845386",
         "Date": "02-01-2027",
         "Flight": "EN 1925",
@@ -549,6 +559,16 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "GateArea": "T2 Main E4",
         "Gate": "G30"
+    },
+    {
+        "aodbUniqueId": "20270102845199",
+        "Date": "02-01-2027",
+        "Flight": "LH 415",
+        "Dest": "IAD",
+        "AirlineCode": "LH",
+        "terminalIdentifier": "2",
+        "GateArea": "T2 Main E5",
+        "Gate": "H44"
     },
     {
         "aodbUniqueId": "20270102845071",
@@ -987,8 +1007,8 @@ let MUC_Gate_Info_arr = `[
         "Dest": "BRI",
         "AirlineCode": "EN",
         "terminalIdentifier": "2",
-        "GateArea": "T2 Sat E4",
-        "Gate": "K28"
+        "GateArea": "T2 Main E3",
+        "Gate": "G82"
     },
     {
         "aodbUniqueId": "20270102845290",
@@ -1061,6 +1081,16 @@ let MUC_Gate_Info_arr = `[
         "Gate": "K16"
     },
     {
+        "aodbUniqueId": "20270102845582",
+        "Date": "02-01-2027",
+        "Flight": "LH 1811",
+        "Dest": "BCN",
+        "AirlineCode": "LH",
+        "terminalIdentifier": "2",
+        "GateArea": "T2 Sat E4",
+        "Gate": "K16"
+    },
+    {
         "aodbUniqueId": "20270102845127",
         "Date": "02-01-2027",
         "Flight": "LH 1617",
@@ -1109,16 +1139,6 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "GateArea": "T2 Sat E4",
         "Gate": "K15"
-    },
-    {
-        "aodbUniqueId": "20270102845582",
-        "Date": "02-01-2027",
-        "Flight": "LH 1811",
-        "Dest": "BCN",
-        "AirlineCode": "LH",
-        "terminalIdentifier": "2",
-        "GateArea": "T2 Sat E4",
-        "Gate": "K16"
     },
     {
         "aodbUniqueId": "20270102845128",
@@ -1301,16 +1321,6 @@ let MUC_Gate_Info_arr = `[
         "Gate": "D01"
     },
     {
-        "aodbUniqueId": "20270102845441",
-        "Date": "02-01-2027",
-        "Flight": "LH 2147",
-        "Dest": "STR",
-        "AirlineCode": "LH",
-        "terminalIdentifier": "2",
-        "GateArea": "T2 Main E4",
-        "Gate": "G10"
-    },
-    {
         "aodbUniqueId": "20270102845084",
         "Date": "02-01-2027",
         "Flight": "FI 532",
@@ -1457,8 +1467,8 @@ let MUC_Gate_Info_arr = `[
         "Dest": "BEG",
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
-        "GateArea": "T2 Sat E5",
-        "Gate": "L06"
+        "GateArea": "T2 Main E5",
+        "Gate": "H24"
     },
     {
         "aodbUniqueId": "20270102845530",
@@ -1531,16 +1541,6 @@ let MUC_Gate_Info_arr = `[
         "Gate": "G46"
     },
     {
-        "aodbUniqueId": "20270102845315",
-        "Date": "02-01-2027",
-        "Flight": "LH 2399",
-        "Dest": "BSL",
-        "AirlineCode": "LH",
-        "terminalIdentifier": "2",
-        "GateArea": "T2 Main E4",
-        "Gate": "G46"
-    },
-    {
         "aodbUniqueId": "20270102845333",
         "Date": "02-01-2027",
         "Flight": "LH 2451",
@@ -1549,6 +1549,16 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "GateArea": "T2 Main E4",
         "Gate": "G04"
+    },
+    {
+        "aodbUniqueId": "20270102845315",
+        "Date": "02-01-2027",
+        "Flight": "LH 2399",
+        "Dest": "BSL",
+        "AirlineCode": "LH",
+        "terminalIdentifier": "2",
+        "GateArea": "T2 Main E4",
+        "Gate": "G46"
     },
     {
         "aodbUniqueId": "20270102845251",
@@ -1818,7 +1828,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
         "GateArea": "T2 Main E4",
-        "Gate": "G18"
+        "Gate": "G14"
     },
     {
         "aodbUniqueId": "20270102845608",
@@ -1867,18 +1877,8 @@ let MUC_Gate_Info_arr = `[
         "Dest": "KRK",
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
-        "GateArea": "T2 Sat E4",
-        "Gate": "K03"
-    },
-    {
-        "aodbUniqueId": "20270102845050",
-        "Date": "02-01-2027",
-        "Flight": "LH 2305",
-        "Dest": "AMS",
-        "AirlineCode": "LH",
-        "terminalIdentifier": "2",
         "GateArea": "T2 Main E4",
-        "Gate": "G48"
+        "Gate": "G18"
     },
     {
         "aodbUniqueId": "20270102845207",
@@ -2037,8 +2037,8 @@ let MUC_Gate_Info_arr = `[
         "Dest": "HAM",
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
-        "GateArea": "T2 Main E4",
-        "Gate": "G14"
+        "GateArea": "T2 Sat E4",
+        "Gate": "K06"
     },
     {
         "aodbUniqueId": "20270102845119",
